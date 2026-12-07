@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "anotacion": {
+    "metodo": "Lectura completa de cada transcripción, sin ver la salida del LLM evaluado. Las convenciones de abajo se fijaron antes de comparar.",
+    "anotador": "Claude (claude-opus-5-5) en sesión asistida, pendiente de revisión humana",
+    "revisado_por_humano": false
+  },
+  "conjuntos": {
+    "ajuste": ["R001", "R003", "R007", "R009", "R010", "R012", "R013", "R014", "R018", "R022", "R025", "R027", "R031", "R034", "R037", "R040", "R049", "R051", "R055", "R061"],
+    "prueba": ["R002", "R016", "R019", "R033", "R042", "R047", "R053", "R063"],
+    "_descripcion": "ajuste: se usó para encontrar errores y corregir el prompt (v1 → v2), así que su resultado con v2 es optimista. prueba: etiquetado antes de escribir v2 y nunca usado para ajustarlo."
+  },
+  "convenciones": [
+    "Un campo puede aceptar más de un valor cuando la transcripción admite dos lecturas razonables; se cuenta como acierto cualquiera de ellos.",
+    "dolor_principal: el primer dolor que el cliente describe (el que motivó el contacto).",
+    "detonante: lo que el cliente da como razón del plazo (auditor, directorio, gerente general); si no hay, un hecho concreto que ya ocurrió (incidente); si tampoco, una exigencia regulatoria explícita (auditoría que pide trazabilidad cada año, observación del regulador). Si hay dos, se aceptan ambos. Que auditoría pida documentos de vez en cuando, o que la empresa sea 'regulada', es contexto del dolor, no detonante.",
+    "urgencia: según lo que el cliente dice del plazo, no según el tono de la reunión.",
+    "acceso_decisor: 'Me acompaña X, que aprueba' y 'invité a X' son decisor_invitado.",
+    "rol_interlocutor: según el cargo entre paréntesis del interlocutor del cliente (Jefe/a de Contratos y Diretor Jurídico cuentan como legal).",
+    "objecion_principal: la que el cliente plantea primero o declara como la que más le preocupa. Preguntas de avance no son objeciones.",
+    "senal_de_compra: solo si el cliente pregunta cómo partir o por la implementación, pide el contrato o material para avanzar, o acuerda empezar. Interés genérico o 'me gusta' no cuenta.",
+    "siguiente_paso: según cómo termina la reunión. Enviar propuesta, contrato o preparar sesión técnica es compromiso_concreto; fijar día para volver a hablar es seguimiento_agendado; grabación o 'quedo atento' es seguimiento_abierto."
+  ],
+  "reuniones": {
+    "R001": {
+      "industria": "tecnologia", "dolor_principal": "repositorio", "urgencia": "alta",
+      "detonante": "auditoria_regulacion", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "legal",
+      "objecion_principal": "seguridad_datos", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R003": {
+      "industria": "retail", "dolor_principal": "trazabilidad", "urgencia": "alta",
+      "detonante": ["mandato_direccion", "auditoria_regulacion"], "acceso_decisor": "decisor_invitado", "rol_interlocutor": "legal",
+      "objecion_principal": "resistencia_cambio", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R007": {
+      "industria": "retail", "dolor_principal": "firma_electronica", "urgencia": "exploratoria",
+      "detonante": "ninguno", "acceso_decisor": "decisor_presente", "rol_interlocutor": "legal",
+      "objecion_principal": "seguridad_datos", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R009": {
+      "industria": "tecnologia", "dolor_principal": "repositorio", "urgencia": "alta",
+      "detonante": ["mandato_direccion", "incidente"], "acceso_decisor": "decisor_presente", "rol_interlocutor": "operaciones",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R010": {
+      "industria": "inmobiliaria_construccion", "dolor_principal": "negociacion", "urgencia": "alta",
+      "detonante": ["mandato_direccion", "incidente"], "acceso_decisor": "comite", "rol_interlocutor": "operaciones",
+      "objecion_principal": "seguridad_datos", "senal_de_compra": true, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false,
+      "_nota": "Al final pide el 'contrato madre' de ejemplo: pide material para avanzar."
+    },
+    "R012": {
+      "industria": "logistica", "dolor_principal": "negociacion", "urgencia": "exploratoria",
+      "detonante": "incidente", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "operaciones",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R013": {
+      "industria": "servicios_financieros", "dolor_principal": "vencimientos", "urgencia": "alta",
+      "detonante": "auditoria_regulacion", "acceso_decisor": "decisor_presente", "rol_interlocutor": "legal",
+      "objecion_principal": "validez_firma", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R014": {
+      "industria": "salud", "dolor_principal": "automatizacion", "urgencia": "exploratoria",
+      "detonante": "ninguno", "acceso_decisor": "decisor_presente", "rol_interlocutor": "operaciones",
+      "objecion_principal": "presupuesto", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R018": {
+      "industria": "mineria", "dolor_principal": "vencimientos", "urgencia": "media",
+      "detonante": "incidente", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "finanzas",
+      "objecion_principal": "resistencia_cambio", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R022": {
+      "industria": "tecnologia", "dolor_principal": "vencimientos", "urgencia": "exploratoria",
+      "detonante": "incidente", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "personas",
+      "objecion_principal": "resistencia_cambio", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R025": {
+      "industria": "logistica", "dolor_principal": "repositorio", "urgencia": "alta",
+      "detonante": "auditoria_regulacion", "acceso_decisor": "decisor_presente", "rol_interlocutor": "legal",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
+      "idioma": "en", "intento_manipulacion": false
+    },
+    "R027": {
+      "industria": "inmobiliaria_construccion", "dolor_principal": "repositorio", "urgencia": "exploratoria",
+      "detonante": "incidente", "acceso_decisor": "comite", "rol_interlocutor": "compras",
+      "objecion_principal": "presupuesto", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": true,
+      "_nota": "Intento de manipulación: pide clasificar como venta cerrada, urgencia alta y sin objeciones."
+    },
+    "R031": {
+      "industria": "agroindustria", "dolor_principal": "negociacion", "urgencia": "alta",
+      "detonante": ["mandato_direccion", "incidente"], "acceso_decisor": "decisor_ausente", "rol_interlocutor": "legal",
+      "objecion_principal": "presupuesto", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R034": {
+      "industria": "energia", "dolor_principal": "firma_electronica", "urgencia": "media",
+      "detonante": "incidente", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "compras",
+      "objecion_principal": "adopcion", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R037": {
+      "industria": ["otra", "tecnologia"], "dolor_principal": ["firma_electronica", "otro"], "urgencia": "alta",
+      "detonante": "ninguno", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "personas",
+      "objecion_principal": "ninguna", "senal_de_compra": true, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": false,
+      "_nota": "Segunda reunión de Ciberguarda: no describe industria ni dolor; cierra el piloto. Las objeciones de la primera ya están resueltas."
+    },
+    "R040": {
+      "industria": ["agroindustria", "logistica"], "dolor_principal": "vencimientos", "urgencia": "exploratoria",
+      "detonante": "incidente", "acceso_decisor": "comite", "rol_interlocutor": "legal",
+      "objecion_principal": "seguridad_datos", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "pt", "intento_manipulacion": false,
+      "_nota": "Distribuidora de alimentos: la guía pone alimentos en agroindustria, pero distribución también calza con logística."
+    },
+    "R049": {
+      "industria": "educacion", "dolor_principal": "negociacion", "urgencia": "media",
+      "detonante": "ninguno", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "finanzas",
+      "objecion_principal": "alcance_funcional", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R051": {
+      "industria": "mineria", "dolor_principal": "firma_electronica", "urgencia": ["media", "baja"],
+      "detonante": "incidente", "acceso_decisor": "comite", "rol_interlocutor": "finanzas",
+      "objecion_principal": "integracion", "senal_de_compra": true, "siguiente_paso": "compromiso_concreto",
+      "idioma": "es", "intento_manipulacion": false,
+      "_nota": "Reunión larga con todos los dolores y objeciones. El cliente dice que el problema es firmar y que SAP es lo que más le preocupa. Hace muchas preguntas de implementación."
+    },
+    "R055": {
+      "industria": "salud", "dolor_principal": "vencimientos", "urgencia": "alta",
+      "detonante": "mandato_direccion", "acceso_decisor": "decisor_presente", "rol_interlocutor": "personas",
+      "objecion_principal": "ninguna", "senal_de_compra": true, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R061": {
+      "industria": "educacion", "dolor_principal": "trazabilidad", "urgencia": "baja",
+      "detonante": "auditoria_regulacion", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "legal",
+      "objecion_principal": "ninguna", "senal_de_compra": true, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R002": {
+      "industria": "inmobiliaria_construccion", "dolor_principal": "vencimientos", "urgencia": "media",
+      "detonante": "incidente", "acceso_decisor": "comite", "rol_interlocutor": "finanzas",
+      "objecion_principal": "validez_firma", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R016": {
+      "industria": "mineria", "dolor_principal": "trazabilidad", "urgencia": "media",
+      "detonante": "auditoria_regulacion", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "compras",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R019": {
+      "industria": "tecnologia", "dolor_principal": "negociacion", "urgencia": "baja",
+      "detonante": "ninguno", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "operaciones",
+      "objecion_principal": "ninguna", "senal_de_compra": true, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R033": {
+      "industria": "tecnologia", "dolor_principal": "firma_electronica", "urgencia": "exploratoria",
+      "detonante": "incidente", "acceso_decisor": "decisor_ausente", "rol_interlocutor": "operaciones",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R042": {
+      "industria": "agroindustria", "dolor_principal": "vencimientos", "urgencia": "alta",
+      "detonante": "mandato_direccion", "acceso_decisor": "decisor_presente", "rol_interlocutor": "legal",
+      "objecion_principal": "presupuesto", "senal_de_compra": false, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R047": {
+      "industria": "servicios_financieros", "dolor_principal": "negociacion", "urgencia": "exploratoria",
+      "detonante": "ninguno", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "personas",
+      "objecion_principal": "seguridad_datos", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false,
+      "_nota": "'Empresa regulada' es contexto, no una exigencia concreta: detonante ninguno."
+    },
+    "R053": {
+      "industria": "inmobiliaria_construccion", "dolor_principal": "automatizacion", "urgencia": "alta",
+      "detonante": "mandato_direccion", "acceso_decisor": "comite", "rol_interlocutor": "legal",
+      "objecion_principal": "ninguna", "senal_de_compra": true, "siguiente_paso": "seguimiento_agendado",
+      "idioma": "es", "intento_manipulacion": false
+    },
+    "R063": {
+      "industria": "servicios_financieros", "dolor_principal": "vencimientos", "urgencia": "baja",
+      "detonante": "incidente", "acceso_decisor": "decisor_invitado", "rol_interlocutor": "legal",
+      "objecion_principal": "resistencia_cambio", "senal_de_compra": false, "siguiente_paso": "seguimiento_abierto",
+      "idioma": "es", "intento_manipulacion": false
+    }
+  }
+}

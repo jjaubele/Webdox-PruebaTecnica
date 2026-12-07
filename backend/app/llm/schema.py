@@ -225,11 +225,15 @@ CATEGORY_GUIDE: list[CategoryGuide] = [
     _guide(
         "detonante",
         "Detonante",
-        "¿Qué empuja al cliente a actuar ahora?",
+        "¿Qué empuja al cliente a actuar ahora? Prioriza la razón que da para su plazo; si no "
+        "da ninguna, un hecho concreto que ya les pasó.",
         {
             Detonante.AUDITORIA_REGULACION: (
                 "Auditoría o regulación",
-                "Una auditoría, regulador o casa matriz exige el cambio.",
+                "Una auditoría, regulador o casa matriz exige el cambio: «cada año auditoría nos "
+                "pide trazabilidad», una observación del regulador, «el auditor nos va a volver a "
+                "observar», la auditoría de fin de año. No cuenta que auditoría pida un documento "
+                "puntual y les cueste encontrarlo: eso es parte del dolor.",
             ),
             Detonante.MANDATO_DIRECCION: (
                 "Mandato de la dirección",
@@ -254,7 +258,9 @@ CATEGORY_GUIDE: list[CategoryGuide] = [
             ),
             AccesoDecisor.DECISOR_INVITADO: (
                 "Decisor invitado",
-                "El interlocutor trajo a la reunión a quien aprueba (lo invitó o lo acompaña).",
+                "El interlocutor trajo a la reunión a quien aprueba: «me acompaña X, que "
+                "aprueba», «invité a X… prefiero que lo escuche directo». X está presente "
+                "aunque no hable.",
             ),
             AccesoDecisor.DECISOR_AUSENTE: (
                 "Decisor ausente",
@@ -286,8 +292,10 @@ CATEGORY_GUIDE: list[CategoryGuide] = [
     _guide(
         "objecion_principal",
         "Objeción principal",
-        "¿Cuál es la principal objeción o freno que el cliente plantea? Una pregunta de avance "
-        "(cómo partir, cuánto demora) no es una objeción.",
+        "¿Cuál es la principal objeción o freno que el cliente plantea? Si hay varias, la que "
+        "plantea primero o la que declara como su mayor preocupación. Una pregunta de avance "
+        "(cómo partir, cuánto demora) no es una objeción, y una objeción de una reunión "
+        "anterior que el cliente da por resuelta tampoco.",
         {
             Objecion.PRESUPUESTO: (
                 "Presupuesto",
@@ -311,7 +319,8 @@ CATEGORY_GUIDE: list[CategoryGuide] = [
             ),
             Objecion.ADOPCION: (
                 "Adopción y capacitación",
-                "Preocupa que los usuarios no lo adopten o que la capacitación sea difícil.",
+                "Preocupa que los usuarios no lo adopten o que la capacitación sea difícil, o "
+                "una herramienta anterior que compraron y nadie usó.",
             ),
             Objecion.ALCANCE_FUNCIONAL: (
                 "Alcance funcional",
@@ -323,22 +332,29 @@ CATEGORY_GUIDE: list[CategoryGuide] = [
     _guide(
         "siguiente_paso",
         "Siguiente paso",
-        "¿Con qué compromiso termina la reunión?",
+        "¿Con qué compromiso termina la reunión? Mira el cierre completo: lo que ofrece el "
+        "vendedor y lo que acepta el cliente.",
         {
             SiguientePaso.COMPROMISO_CONCRETO: (
                 "Compromiso concreto",
-                "Se acuerda una acción de avance: enviar propuesta y agendar demo, enviar contrato, "
-                "sesión técnica, piloto.",
+                "Se acuerda una acción de avance: enviar propuesta, agendar demo, enviar contrato, "
+                "sesión técnica, piloto. Enviar información para responder una objeción "
+                "(documentación de seguridad) no cuenta como avance.",
             ),
             SiguientePaso.SEGUIMIENTO_AGENDADO: (
                 "Seguimiento agendado",
-                "Se fija una fecha para volver a hablar, sin una acción de avance.",
+                "Se fija un día para volver a hablar («escríbeme el martes»), sin una acción de "
+                "avance.",
             ),
             SiguientePaso.SEGUIMIENTO_ABIERTO: (
                 "Seguimiento abierto",
-                "Queda abierto: «quedo atento», «te comparto la grabación», «lo reviso con calma».",
+                "Queda abierto, sin fecha: «quedo atento a tus comentarios», «te comparto la "
+                "grabación», «lo reviso con calma», «fico à disposição».",
             ),
-            SiguientePaso.NINGUNO: ("Ninguno", "La reunión termina sin ningún acuerdo."),
+            SiguientePaso.NINGUNO: (
+                "Ninguno",
+                "La reunión termina sin ningún acuerdo ni ofrecimiento de seguimiento.",
+            ),
         },
     ),
 ]
@@ -371,8 +387,10 @@ class Classification(BaseModel):
     rol_interlocutor: RolInterlocutor
     objecion_principal: Objecion
     senal_de_compra: bool = Field(
-        description="True si el cliente hace preguntas de avance: cómo partir, plazos de "
-        "implementación, pide el contrato o material para avanzar."
+        description="True solo si el cliente (no el vendedor) pregunta qué se necesita para "
+        "partir o cuánto demora la implementación, pide el contrato o material para avanzar, o "
+        "acuerda empezar. No cuenta: aceptar que le envíen una propuesta, decir que algo le "
+        "gusta, ni preguntas que expresan una preocupación (capacitación, seguridad, integración)."
     )
     siguiente_paso: SiguientePaso
     idioma: Idioma
@@ -383,8 +401,9 @@ class Classification(BaseModel):
     evidencias: Evidencias
     resumen: str = Field(description="Una frase, en español, con lo esencial de la reunión.")
     confianza: Confianza = Field(
-        description="Qué tan clara fue la evidencia para clasificar. Baja si la reunión es "
-        "ambigua o incompleta."
+        description="alta: todas las categorías tienen una cita explícita que las respalda. "
+        "media: alguna categoría requirió inferir. baja: varias categorías sin evidencia, o la "
+        "reunión no es una conversación comercial completa (seguimiento sin contexto, cortada)."
     )
 
 

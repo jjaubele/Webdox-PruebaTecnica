@@ -6,6 +6,9 @@ Uso (desde backend/):
     python -m scripts.classify_batch --limit 3          # las primeras 3 pendientes
     python -m scripts.classify_batch --force            # reclasifica aunque esté en caché
     python -m scripts.classify_batch --show-prompt R027 # muestra el prompt, sin llamar a la API
+
+Para experimentos (comparar modelos) sin tocar data/classifications.json:
+    python -m scripts.classify_batch --model claude-sonnet-5-5 --output data/runs/sonnet.json
 """
 
 from __future__ import annotations
@@ -13,6 +16,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import sys
+from pathlib import Path
 
 from app.core.config import get_settings
 from app.data import DataLoadError, load_clean_dataset
@@ -72,7 +76,16 @@ def main() -> int:
     parser.add_argument(
         "--show-prompt", metavar="ID", help="Imprime el prompt de una reunión y sale."
     )
+    parser.add_argument("--model", help=f"Modelo a usar (por defecto {settings.llm_model}).")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        help=f"Archivo de resultados (por defecto {settings.classifications_path}).",
+    )
     args = parser.parse_args()
+    if args.model:
+        settings = settings.model_copy(update={"llm_model": args.model})
+    output = args.output or settings.classifications_path
 
     try:
         dataset = load_clean_dataset(settings.data_csv_path, settings.reference_date)
@@ -99,7 +112,7 @@ def main() -> int:
             return 1
         meetings = [by_id[i] for i in wanted]
 
-    store = ClassificationStore(settings.classifications_path)
+    store = ClassificationStore(output)
     classifier = ClaudeClassifier(settings)
 
     if args.limit is not None:
@@ -136,7 +149,7 @@ def main() -> int:
         return 130
 
     _print_summary(summary, classifier.model)
-    print(f"\nResultados en {settings.classifications_path}")
+    print(f"\nResultados en {output}")
     return 0 if summary.fallidas == 0 else 3
 
 

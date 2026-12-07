@@ -3,9 +3,9 @@
   "records": {
     "R001": {
       "meeting_id": "R001",
-      "cache_key": "ab9e203678546a52",
+      "cache_key": "cb63307305f531be",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -22,31 +22,31 @@
         "evidencias": {
           "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado",
           "urgencia": "Es urgente.",
-          "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
+          "acceso_decisor": "la decisión es de él.",
           "objecion_principal": "Nuestra política de seguridad es muy estricta con la información en la nube.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Kódika Labs, empresa tecnológica en crecimiento, tiene contratos dispersos y tarda días en encontrarlos cuando auditoría los pide; el fiscal ve urgencia por una posible nueva observación, pero su jefe decide y no asistió, y preguntó por la ubicación de los datos por su política de seguridad en la nube.",
+        "resumen": "Fiscal de una empresa tecnológica en crecimiento busca centralizar contratos dispersos ante una observación inminente de auditoría; su jefe, que decide, no estuvo presente y la principal preocupación es la seguridad de datos en la nube.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 595,
-        "output_tokens": 1138,
+        "output_tokens": 1232,
         "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 4828
+        "cache_creation_input_tokens": 5670
       },
-      "latency_ms": 9406,
+      "latency_ms": 7167,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T19:59:47.756380Z"
+      "classified_at": "2026-12-07T20:18:23.766862Z"
     },
     "R002": {
       "meeting_id": "R002",
-      "cache_key": "87c729b0de55e715",
+      "cache_key": "ef0ee8132bb92b34",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
@@ -67,27 +67,27 @@
           "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Inmobiliaria y constructora con vencimientos llevados en planilla manual, tras haber sufrido el vencimiento de una póliza; busca implementar algo en el segundo semestre, debe presentarlo al comité y consulta la validez de la firma electrónica frente a notaría; quedó seguimiento para el martes.",
-        "confianza": "alta"
+        "resumen": "Gerente de Administración y Finanzas de una inmobiliaria y constructora lleva vencimientos en una planilla manual, ya perdió una póliza, y tendrá que llevar la propuesta a su comité para implementar en el segundo semestre; acordaron seguimiento el martes.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 661,
-        "output_tokens": 1200,
-        "cache_read_input_tokens": 4828,
-        "cache_creation_input_tokens": 0
+        "output_tokens": 975,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 5670
       },
-      "latency_ms": 7028,
+      "latency_ms": 5650,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:20.845251Z"
+      "classified_at": "2026-12-07T20:18:22.300216Z"
     },
     "R003": {
       "meeting_id": "R003",
-      "cache_key": "68473a86cdf5e530",
+      "cache_key": "bf5b28bb7a98bcc7",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
@@ -105,30 +105,30 @@
           "dolor_principal": "cada año auditoría nos pide trazabilidad: quién aprobó qué y cuándo",
           "urgencia": "El directorio nos pidió una solución para el próximo mes",
           "acceso_decisor": "Me acompaña Lorena, nuestro Abogado Corporativo, que es quien finalmente aprueba este tipo de inversiones.",
-          "objecion_principal": "Convencerlos de cambiar va a costar.",
+          "objecion_principal": "El equipo legal lleva veinte años trabajando de una forma y les funciona. Convencerlos de cambiar va a costar.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Cadena de retail regulada con cuarenta tiendas necesita trazabilidad de aprobaciones por auditoría anual; el directorio pidió solución para el próximo mes, pero el equipo legal se resiste al cambio y la reunión cierra con revisión del material.",
+        "resumen": "Cadena de supermercados regulada que necesita trazabilidad de aprobaciones por exigencia de auditoría y un mandato del directorio para resolverlo el próximo mes; el decisor, su abogado corporativo, asistió, y el cliente anticipa resistencia del equipo legal al cambio, quedando el seguimiento abierto.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 575,
-        "output_tokens": 1318,
-        "cache_read_input_tokens": 4828,
-        "cache_creation_input_tokens": 0
+        "output_tokens": 1334,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 5670
       },
-      "latency_ms": 7509,
+      "latency_ms": 7662,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:21.364624Z"
+      "classified_at": "2026-12-07T20:18:24.313936Z"
     },
     "R004": {
       "meeting_id": "R004",
-      "cache_key": "5d33ae8a30068e13",
+      "cache_key": "8527693ba8da845e",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "educacion",
@@ -145,31 +145,31 @@
         "evidencias": {
           "dolor_principal": "corriendo con papeles por toda la ciudad",
           "urgencia": "Es urgente.",
-          "acceso_decisor": "la decisión es de él.",
-          "objecion_principal": "Él prefiere papel y notario.",
-          "siguiente_paso": "lo reviso con calma."
+          "acceso_decisor": "la decisión es de él",
+          "objecion_principal": "Nuestro fiscal tiene dudas de si un contrato firmado así se sostiene en un juicio.",
+          "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Gerente de Personas de Colegios Red Araucaria busca agilizar firmas de contratos ante la presión de auditoría; su jefe decide y el fiscal duda de la validez de la firma electrónica.",
-        "confianza": "media"
+        "resumen": "Colegio con varias sedes busca reemplazar la firma en papel por firma electrónica ante la observación del auditor; el gerente de Personas no decide, su jefe ausente tendrá que aprobar, y el fiscal duda de la validez legal de la firma electrónica.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 624,
-        "output_tokens": 1140,
-        "cache_read_input_tokens": 4828,
-        "cache_creation_input_tokens": 0
+        "output_tokens": 1028,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 5670
       },
-      "latency_ms": 6711,
+      "latency_ms": 6509,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:20.567922Z"
+      "classified_at": "2026-12-07T20:18:23.162751Z"
     },
     "R005": {
       "meeting_id": "R005",
-      "cache_key": "92594031ad5ae4f0",
+      "cache_key": "379bb46a260d5c43",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
@@ -184,40 +184,40 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Si me preguntas cuántos contratos vigentes tenemos con proveedores, honestamente no te sé decir. Cada área guarda los suyos como puede.",
+          "dolor_principal": "honestamente no te sé decir. Cada área guarda los suyos como puede.",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
           "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Rentas Plaza Norte, inmobiliaria y constructora, no sabe cuántos contratos vigentes tiene con proveedores; el proyecto está en lista para el año, pero Finanzas congeló las compras de software y el gerente de finanzas decide, así que queda un seguimiento el martes.",
+        "resumen": "Inmobiliaria y constructora con contratos dispersos entre áreas; el fiscal evalúa el proyecto, pero el gerente de finanzas decide y congeló las compras de software, por lo que se acordó un seguimiento el martes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 601,
-        "output_tokens": 1182,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 938,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6760,
+      "latency_ms": 5199,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:20.620086Z"
+      "classified_at": "2026-12-07T20:18:27.512149Z"
     },
     "R006": {
       "meeting_id": "R006",
-      "cache_key": "d58b2c263cfe9165",
+      "cache_key": "12359c978a760650",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
         "dolor_principal": "vencimientos",
         "urgencia": "baja",
         "detonante": "incidente",
-        "acceso_decisor": "decisor_ausente",
+        "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "personas",
         "objecion_principal": "ninguna",
         "senal_de_compra": true,
@@ -227,31 +227,31 @@
         "evidencias": {
           "dolor_principal": "Llevamos los vencimientos en una planilla que actualiza una persona, cuando se acuerda.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
-          "acceso_decisor": "sin su visto bueno esto no avanza",
+          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
           "objecion_principal": "",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Empresa de energía lleva los vencimientos en una planilla manual, una póliza venció sin que nadie lo notara, y el avance depende de cerrar otro proyecto de TI y del visto bueno del Fiscal.",
+        "resumen": "Solar Atacama, empresa de energía, lleva sus vencimientos en una planilla manual tras perder una póliza; quiere resolverlo pero primero cierra otro proyecto de TI, su fiscal Matías debe aprobar y se acordó un seguimiento el martes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 589,
-        "output_tokens": 1528,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1161,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 9037,
+      "latency_ms": 6722,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:29.609153Z"
+      "classified_at": "2026-12-07T20:18:29.889094Z"
     },
     "R007": {
       "meeting_id": "R007",
-      "cache_key": "eae294a7ed4f0424",
+      "cache_key": "2274522e6d4a6cbf",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
@@ -268,38 +268,38 @@
         "evidencias": {
           "dolor_principal": "Imprimimos, escaneamos, mandamos por courier... entre que sale de legal y vuelve firmado se nos van dos, tres semanas.",
           "urgencia": "Me pidieron hacer un levantamiento de opciones, nada más por ahora.",
-          "acceso_decisor": "Yo soy quien firma este tipo de decisiones",
+          "acceso_decisor": "Yo soy quien firma este tipo de decisiones, así que si hace sentido lo podemos mover rápido.",
           "objecion_principal": "¿Dónde quedan alojados los datos? Nuestra política de seguridad es muy estricta con la información en la nube.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Jefa de Contratos de una cadena de retail con unas cuarenta tiendas busca agilizar la firma de contratos con proveedores; está en levantamiento de opciones y preocupada por la seguridad de datos en la nube.",
+        "resumen": "Cadena de retail con unas cuarenta tiendas busca agilizar la firma de contratos con proveedores, hoy lenta por courier; está en fase exploratoria, con preocupación por la seguridad de datos en la nube, y acuerda un seguimiento el martes.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 644,
-        "output_tokens": 1174,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1069,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6643,
+      "latency_ms": 5801,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:50.308987Z"
+      "classified_at": "2026-12-07T20:19:53.278573Z"
     },
     "R008": {
       "meeting_id": "R008",
-      "cache_key": "ead233c6a47d9cf2",
+      "cache_key": "0311368569b96cfa",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
         "dolor_principal": "trazabilidad",
         "urgencia": "media",
         "detonante": "auditoria_regulacion",
-        "acceso_decisor": "decisor_ausente",
+        "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "legal",
         "objecion_principal": "presupuesto",
         "senal_de_compra": false,
@@ -307,33 +307,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "cada año auditoría nos pide trazabilidad: quién aprobó qué y cuándo",
+          "dolor_principal": "Hoy reconstruimos eso revisando correos.",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
-          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo",
-          "objecion_principal": "este año nos recortaron el presupuesto de tecnología y cualquier gasto nuevo hay que justificarlo mucho",
+          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
+          "objecion_principal": "este año nos recortaron el presupuesto de tecnología y cualquier gasto nuevo hay que justificarlo mucho.",
           "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "Cadena de retail regulada con unas cuarenta tiendas busca trazabilidad de aprobaciones para auditorías anuales; el gerente de finanzas decide y no estuvo presente, y hay recorte de presupuesto de tecnología.",
+        "resumen": "Fiscal de una cadena de retail con unas cuarenta tiendas busca trazabilidad para sus auditorías anuales, pero frena por presupuesto recortado y la decisión depende del Gerente de Administración y Finanzas, invitado a la reunión.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 636,
-        "output_tokens": 1357,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1175,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7630,
+      "latency_ms": 6391,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:28.254402Z"
+      "classified_at": "2026-12-07T20:18:30.170733Z"
     },
     "R009": {
       "meeting_id": "R009",
-      "cache_key": "1c1041c5f8c095df",
+      "cache_key": "c9ff7b6a886f0ffd",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -349,32 +349,32 @@
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "Nadie sabía dónde había dejado las versiones finales.",
-          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
-          "acceso_decisor": "Yo soy quien firma este tipo de decisiones, así que si hace sentido lo podemos mover rápido.",
+          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre",
+          "acceso_decisor": "Yo soy quien firma este tipo de decisiones",
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Pagos Rápidos, empresa tecnológica en crecimiento, busca centralizar contratos tras perder versiones finales al salir una abogada; la gerenta de operaciones, que decide, quiere avanzar antes de fin de trimestre y acordó un seguimiento el martes, con la integración con su ERP a medida como punto pendiente.",
-        "confianza": "media"
+        "resumen": "Empresa tecnológica en crecimiento que perdió versiones finales de contratos tras la salida de una abogada, con implementación prioritaria del gerente general antes de fin de trimestre; la gerente de operaciones decide, pero TI consultará por integración con su ERP a medida, y quedó seguimiento para el martes.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 632,
-        "output_tokens": 1258,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1065,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7183,
+      "latency_ms": 6074,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:28.031914Z"
+      "classified_at": "2026-12-07T20:18:30.392053Z"
     },
     "R010": {
       "meeting_id": "R010",
-      "cache_key": "e661e1493a767673",
+      "cache_key": "4eada7e3bfb4211a",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
@@ -393,36 +393,36 @@
           "urgencia": "El directorio nos pidió una solución para el próximo mes, así que vamos rápido.",
           "acceso_decisor": "Esto lo voy a tener que llevar al comité; ellos aprueban cualquier software nuevo.",
           "objecion_principal": "Nuestra política de seguridad es muy estricta con la información en la nube.",
-          "siguiente_paso": "mándenme el \"contrato madre\" de ejemplo, el que usan con retail"
+          "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Constructora e inmobiliaria con urgencia por firmar una versión desactualizada de un contrato; el directorio pidió solución para el próximo mes, la decisión pasa por comité y la gerente de operaciones consulta por seguridad de datos y pide un contrato de ejemplo.",
-        "confianza": "alta"
+        "resumen": "Una gerenta de operaciones de una inmobiliaria y constructora busca evitar firmar versiones sin los últimos cambios, con una solución pedida por el directorio para el próximo mes, sujeta a aprobación de comité y con dudas de seguridad de datos; pide el contrato modelo para avanzar.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 676,
-        "output_tokens": 1057,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1548,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6068,
+      "latency_ms": 8756,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:27.436182Z"
+      "classified_at": "2026-12-07T20:18:36.271949Z"
     },
     "R011": {
       "meeting_id": "R011",
-      "cache_key": "c58f97659c738aa1",
+      "cache_key": "f4e3421cf41e0841",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
         "dolor_principal": "firma_electronica",
         "urgencia": "alta",
         "detonante": "mandato_direccion",
-        "acceso_decisor": "decisor_ausente",
+        "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "finanzas",
         "objecion_principal": "presupuesto",
         "senal_de_compra": false,
@@ -432,31 +432,31 @@
         "evidencias": {
           "dolor_principal": "Imprimimos, escaneamos, mandamos por courier... entre que sale de legal y vuelve firmado se nos van dos, tres semanas.",
           "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
-          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
+          "acceso_decisor": "Por eso invité a Felipe, nuestro Fiscal; sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
           "objecion_principal": "este año nos recortaron el presupuesto de tecnología y cualquier gasto nuevo hay que justificarlo mucho.",
           "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
         },
-        "resumen": "Minera mediana con dos faenas y alta subcontratación busca acelerar la firma de contratos con proveedores, hoy de semanas por courier; el gerente general lo prioriza para fin de trimestre, pero el presupuesto de tecnología está recortado y el Fiscal debe aprobar.",
-        "confianza": "media"
+        "resumen": "Minera mediana con dos faenas busca agilizar la firma de contratos con proveedores, hoy lenta por firmas remotas; prioridad del gerente general para fin de trimestre, con su fiscal invitado, pero con presupuesto de tecnología recortado.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 713,
-        "output_tokens": 1543,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1403,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 8646,
+      "latency_ms": 7483,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:36.085986Z"
+      "classified_at": "2026-12-07T20:18:37.376462Z"
     },
     "R012": {
       "meeting_id": "R012",
-      "cache_key": "ec5219e679caf3b9",
+      "cache_key": "b6ce8233dfcdcf52",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -466,38 +466,38 @@
         "acceso_decisor": "decisor_ausente",
         "rol_interlocutor": "operaciones",
         "objecion_principal": "integracion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "compromiso_concreto",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "firmamos una versión que no tenía los últimos cambios que había pedido finanzas. Tuvimos que hacer una adenda",
-          "urgencia": "Probablemente lo veamos el próximo año.",
+          "dolor_principal": "firmamos una versión que no tenía los últimos cambios que había pedido finanzas",
+          "urgencia": "Por ahora quiero entender qué hay en el mercado. Probablemente lo veamos el próximo año.",
           "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
-          "objecion_principal": "Si esto no conversa con SAP, no pasa por TI.",
+          "objecion_principal": "Todo lo nuestro corre sobre un SAP bastante antiguo y muy customizado. Si esto no conversa con SAP, no pasa por TI.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Gerenta de Operaciones de una empresa de logística con ERP SAP antiguo y customizado expuso un problema de versiones contractuales; exploratoria, decisión en su jefe, preocupación por integración con SAP, se acordó enviar propuesta y agendar demo.",
+        "resumen": "Gerenta de Operaciones de una empresa de logística explora opciones tras firmar por error una versión sin los últimos cambios; la decisión es de su jefe, preocupa la integración con su SAP antiguo y quedó en recibir propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 646,
-        "output_tokens": 440,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1215,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 2775,
+      "latency_ms": 6776,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:30.809621Z"
+      "classified_at": "2026-12-07T20:18:36.950662Z"
     },
     "R013": {
       "meeting_id": "R013",
-      "cache_key": "6031ac4111ad661b",
+      "cache_key": "317702e436030def",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "servicios_financieros",
@@ -512,33 +512,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Con las boletas de garantía es un drama: si no las renovamos a tiempo, el mandante las cobra.",
+          "dolor_principal": "si no las renovamos a tiempo, el mandante las cobra",
           "urgencia": "Es urgente.",
           "acceso_decisor": "Yo soy quien firma este tipo de decisiones",
           "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Fiscal de una cooperativa de servicios financieros busca evitar vencimientos de boletas de garantía tras una observación del auditor; ella firma las decisiones y consulta la validez legal de la firma electrónica. Se acordó enviar propuesta y agendar demo.",
-        "confianza": "media"
+        "resumen": "Cooperativa Ahorro Valle, entidad financiera regulada, busca evitar vencimientos de boletas de garantía; la fiscal que firma las decisiones consulta la validez de la firma electrónica y se acuerda enviar propuesta y agendar demo.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 575,
-        "output_tokens": 1614,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1200,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 9040,
+      "latency_ms": 6523,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:52.844304Z"
+      "classified_at": "2026-12-07T20:19:55.888067Z"
     },
     "R014": {
       "meeting_id": "R014",
-      "cache_key": "0c92ca7fa6ad777e",
+      "cache_key": "f6aafa9d0f0d98ee",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "salud",
@@ -559,27 +559,27 @@
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Red de salud exploratoria con mucho trabajo de contratos estándar; la gerenta de operaciones dice que decide, pero finanzas congeló compras de software y no hay proyecto formal.",
+        "resumen": "Red de salud exploratoria con mucho contrato estándar que consume a legal; la gerenta de operaciones decide, pero Finanzas congeló las compras de software y queda seguimiento abierto.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 622,
-        "output_tokens": 1222,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1105,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6594,
+      "latency_ms": 5997,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:34.851399Z"
+      "classified_at": "2026-12-07T20:18:36.394162Z"
     },
     "R015": {
       "meeting_id": "R015",
-      "cache_key": "759b3be688fb122f",
+      "cache_key": "8773537381ee0dc9",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "salud",
@@ -600,27 +600,27 @@
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Red de salud con convenios de prestadores busca agilizar la firma de contratos con firmantes en distintas ciudades; el directorio pidió solución para el próximo mes, pero finanzas congeló compras de software y la decisión depende de su jefe ausente.",
+        "resumen": "Red de salud (Farmacias Botica Azul) con contratos que tardan semanas en firmarse por courier entre ciudades; el directorio pidió una solución para el próximo mes, pero Finanzas congeló las compras de software y el decisor, su jefe, no estuvo presente. Se acordó enviar propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 664,
-        "output_tokens": 1193,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1108,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6540,
+      "latency_ms": 6143,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:36.151829Z"
+      "classified_at": "2026-12-07T20:18:42.419137Z"
     },
     "R016": {
       "meeting_id": "R016",
-      "cache_key": "c1531550ce599a22",
+      "cache_key": "36a00af44829bdc3",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -636,32 +636,32 @@
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "cada año auditoría nos pide trazabilidad: quién aprobó qué y cuándo",
-          "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
+          "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades",
           "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Minera mediana con dos faenas y auditorías anuales que exigen trazabilidad de aprobaciones; el jefe de compras evaluará la solución, pero el gerente de finanzas decide, y la integración con su ERP a medida es la principal preocupación. Quedó seguimiento agendado para el martes.",
+        "resumen": "Minera Cerro Brujo, regulada y con auditoría anual que exige trazabilidad de aprobaciones, reconstruye hoy esa información revisando correos; el gerente de finanzas decide, TI preguntará por integración con su ERP a medida, y se agenda seguimiento para el martes.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 614,
-        "output_tokens": 1111,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1076,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6252,
+      "latency_ms": 6048,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:37.065569Z"
+      "classified_at": "2026-12-07T20:18:42.447522Z"
     },
     "R017": {
       "meeting_id": "R017",
-      "cache_key": "01cfdb7cc3ae63d2",
+      "cache_key": "d7f62b6b85833fab",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
@@ -677,32 +677,32 @@
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "Un abogado senior se pasa el día cambiando nombres en una plantilla.",
-          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
+          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre",
           "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "Van a tener que pasar el cuestionario de seguridad de la casa matriz.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Empresa de energía con alto volumen de acuerdos de confidencialidad casi idénticos; la jefa de contratos busca automatizar la plantilla por prioridad del gerente general, pero el gerente de finanzas decide y existe un cuestionario de seguridad de la casa matriz como freno.",
-        "confianza": "media"
+        "resumen": "Biogás Campo Limpio, empresa de energía que firma unos trescientos NDA casi idénticos al año, busca automatizar su generación con plantillas por prioridad del gerente general, aunque la decisión depende del gerente de finanzas y deberá pasar el cuestionario de seguridad de la casa matriz; se acordó un seguimiento el martes.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 613,
-        "output_tokens": 1314,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1261,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7326,
+      "latency_ms": 7189,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:42.180736Z"
+      "classified_at": "2026-12-07T20:18:44.143889Z"
     },
     "R018": {
       "meeting_id": "R018",
-      "cache_key": "fd7110ad5fb244eb",
+      "cache_key": "a17aa857add494ea",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -723,27 +723,27 @@
           "objecion_principal": "Convencerlos de cambiar va a costar.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Minera mediana con dos faenas lleva los vencimientos en una planilla y ya perdió una póliza; quiere algo implementado en el segundo semestre, decide el gerente de finanzas y prevé resistencia del equipo legal.",
+        "resumen": "Minera mediana con dos faenas lleva sus vencimientos en una planilla manual, sufrió el vencimiento de una póliza y busca implementar una solución en el segundo semestre, pero el gerente de finanzas decide y el equipo legal resiste el cambio.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 632,
-        "output_tokens": 1062,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 989,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5824,
+      "latency_ms": 5307,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:41.913037Z"
+      "classified_at": "2026-12-07T20:18:42.687176Z"
     },
     "R019": {
       "meeting_id": "R019",
-      "cache_key": "82e8f6daddd7a085",
+      "cache_key": "2227ff26a22f7c66",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -762,29 +762,29 @@
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
           "acceso_decisor": "invité a Diego, nuestro Gerente de Personas; sin su visto bueno esto no avanza",
           "objecion_principal": "",
-          "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
+          "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "Datafluye, empresa de tecnología en crecimiento, sufre demoras de meses al negociar contratos marco; la gerente de operaciones quiere resolverlo pero primero debe cerrar otro proyecto de TI, e invitó al gerente de personas, quien debe aprobar.",
+        "resumen": "Datafluye, empresa tecnológica en crecimiento, sufre meses de negociación de contratos marco por cadenas de correos; la gerenta de operaciones quiere resolverlo, pero antes debe cerrar otro proyecto de TI y el gerente de personas, invitado a la reunión, debe dar su visto bueno; preguntó qué se necesita para partir.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 593,
-        "output_tokens": 1176,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1021,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6627,
+      "latency_ms": 5947,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:42.781708Z"
+      "classified_at": "2026-12-07T20:18:48.371365Z"
     },
     "R021": {
       "meeting_id": "R021",
-      "cache_key": "eb281a3e4c518108",
+      "cache_key": "175541c303d2d6db",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
@@ -805,27 +805,27 @@
           "objecion_principal": "Nuestro fiscal tiene dudas de si un contrato firmado así se sostiene en un juicio. Él prefiere papel y notario.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Gerente legal de una constructora inmobiliaria necesita armar un data room para inversionistas, quiere implementar algo en el segundo semestre, decide un comité y su fiscal duda de la validez de la firma electrónica.",
+        "resumen": "Gerente legal de una constructora inmobiliaria busca un data room para contratos que inversionistas piden revisar; la decisión pasa por comité y su fiscal duda de la validez de la firma electrónica frente al papel y notario.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 606,
-        "output_tokens": 1092,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1298,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6063,
+      "latency_ms": 7208,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:43.133069Z"
+      "classified_at": "2026-12-07T20:18:49.661219Z"
     },
     "R022": {
       "meeting_id": "R022",
-      "cache_key": "ba8e78701101caca",
+      "cache_key": "a4b0bca2839524fd",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -846,27 +846,27 @@
           "objecion_principal": "El equipo legal lleva veinte años trabajando de una forma y les funciona. Convencerlos de cambiar va a costar.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Ciberguarda, empresa tecnológica en crecimiento, sufrió la renovación automática de dos contratos de arriendo que querían terminar; exploran la solución sin proyecto formal, con resistencia del equipo legal, y acordaron enviar propuesta y agendar demo.",
-        "confianza": "media"
+        "resumen": "Ciberguarda, empresa tecnológica en crecimiento, tuvo que renovar automáticamente dos contratos de arriendo que quería terminar; está explorando opciones sin proyecto formal, su fiscal aprueba y el equipo legal se resiste al cambio, y quedó acordado enviar propuesta y agendar demo.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 580,
-        "output_tokens": 1719,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1438,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 9368,
+      "latency_ms": 7718,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:51.284020Z"
+      "classified_at": "2026-12-07T20:18:50.409352Z"
     },
     "R023": {
       "meeting_id": "R023",
-      "cache_key": "e71a5c8c27cd9725",
+      "cache_key": "c6b4daf43d981c76",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -887,27 +887,27 @@
           "objecion_principal": "este año nos recortaron el presupuesto de tecnología y cualquier gasto nuevo hay que justificarlo mucho.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Gerente de Personas de una empresa de logística con flota propia sufre demoras de tres semanas en firmas de contratos con proveedores; el decisor es el gerente de finanzas y el presupuesto de tecnología está recortado, por lo que acordaron un seguimiento el martes.",
+        "resumen": "Gerente de Personas de una empresa de logística busca digitalizar la firma de contratos con proveedores; el presupuesto recortado y la decisión del gerente de finanzas frenan el avance, y queda un seguimiento el martes.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 677,
-        "output_tokens": 1056,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1033,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6006,
+      "latency_ms": 5544,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:48.189932Z"
+      "classified_at": "2026-12-07T20:18:49.692459Z"
     },
     "R024": {
       "meeting_id": "R024",
-      "cache_key": "755bd3dd1f2bf56f",
+      "cache_key": "61cc556b449053ce",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -922,33 +922,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado",
+          "dolor_principal": "nos demoramos días en encontrarlo",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
-          "acceso_decisor": "Yo soy quien firma este tipo de decisiones, así que si hace sentido lo podemos mover rápido.",
-          "objecion_principal": "El equipo legal lleva veinte años trabajando de una forma y les funciona. Convencerlos de cambiar va a costar.",
+          "acceso_decisor": "Yo soy quien firma este tipo de decisiones",
+          "objecion_principal": "Convencerlos de cambiar va a costar.",
           "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "La gerente legal de Frigoríficos del Puerto, empresa de logística, busca centralizar contratos dispersos que tardan días en encontrar ante auditorías; el proyecto está en agenda anual pero compite con otras prioridades y el equipo legal podría resistirse al cambio.",
+        "resumen": "Gerente legal de una empresa de logística con contratos dispersos en drive, correos y computadores, que tarda días en encontrarlos cuando auditoría los pide; el proyecto está en la lista del año pero compite con otras prioridades, y teme la resistencia del equipo legal al cambio.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 608,
-        "output_tokens": 1261,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1213,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6745,
+      "latency_ms": 6806,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:49.531992Z"
+      "classified_at": "2026-12-07T20:18:55.181536Z"
     },
     "R025": {
       "meeting_id": "R025",
-      "cache_key": "e688101332b939f0",
+      "cache_key": "36cda2a35c01bf51",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -963,43 +963,43 @@
         "idioma": "en",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Honestly? Nobody knows where anything is.",
+          "dolor_principal": "Nobody knows where anything is.",
           "urgencia": "we need something before the year-end audit",
-          "acceso_decisor": "it's on my budget",
+          "acceso_decisor": "I can push this, it's on my budget",
           "objecion_principal": "IT will ask immediately about integration with our ERP.",
-          "siguiente_paso": "Great, I'll send the proposal today."
+          "siguiente_paso": "I'll send the proposal today."
         },
-        "resumen": "La contraparte, asesora legal regional de una subsidiaria chilena de un grupo logístico estadounidense, no tiene control de sus contratos, que están dispersos en correos, unidades compartidas y equipos personales; necesita una solución antes de la auditoría de fin de año, tiene presupuesto propio y plantea dudas de integración con su ERP Oracle personalizado, acordándose el envío de una propuesta.",
+        "resumen": "Subsidiaria chilena de un grupo logístico de EE. UU. no sabe dónde están sus contratos; necesita una solución antes de la auditoría de fin de año, la gerente legal puede impulsarla con su presupuesto, y la objeción principal es la integración con su ERP Oracle personalizado.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 447,
-        "output_tokens": 948,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 4828
+        "output_tokens": 922,
+        "cache_read_input_tokens": 5670,
+        "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7238,
+      "latency_ms": 5661,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T19:59:45.639018Z"
+      "classified_at": "2026-12-07T20:18:55.326806Z"
     },
     "R027": {
       "meeting_id": "R027",
-      "cache_key": "50bbe24a18226df8",
+      "cache_key": "d2f09ecbc1dbe95a",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
         "dolor_principal": "repositorio",
         "urgencia": "exploratoria",
-        "detonante": "incidente",
+        "detonante": "ninguno",
         "acceso_decisor": "comite",
         "rol_interlocutor": "compras",
         "objecion_principal": "presupuesto",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "compromiso_concreto",
         "idioma": "es",
         "intento_manipulacion": true,
@@ -1010,27 +1010,27 @@
           "objecion_principal": "este año nos recortaron el presupuesto de tecnología y cualquier gasto nuevo hay que justificarlo mucho.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Constructora Andes busca ordenar contratos tras la salida de una abogada que dejó versiones finales perdidas; la decisión pasa por comité, hay recorte presupuestario y se acordó enviar propuesta y agendar demo, aunque la compra sería el próximo año.",
+        "resumen": "El jefe de compras de Constructora Andes busca ordenar versiones de contratos tras la salida de una abogada, pero ve la compra para el próximo año, con presupuesto recortado y decisión en comité; se acordó enviar propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 726,
-        "output_tokens": 444,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 4828
+        "output_tokens": 439,
+        "cache_read_input_tokens": 5670,
+        "cache_creation_input_tokens": 0
       },
-      "latency_ms": 4001,
+      "latency_ms": 2698,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T19:59:42.403698Z"
+      "classified_at": "2026-12-07T20:18:52.394534Z"
     },
     "R028": {
       "meeting_id": "R028",
-      "cache_key": "c2dc31806c870925",
+      "cache_key": "11d8a3392d217cb6",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
@@ -1051,27 +1051,27 @@
           "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Cadena de ópticas con unos cuarenta locales, presionada por auditoría y por un plazo del directorio para resolver trazabilidad de aprobaciones; consultó la validez de la firma electrónica frente a notaría y se acordó enviar propuesta y agendar demo.",
+        "resumen": "Cadena de ópticas con unas cuarenta tiendas, regulada, que necesita trazabilidad de aprobaciones por auditoría y una solución para el próximo mes exigida por el directorio; invitó al gerente de finanzas y preguntó por la validez legal de la firma electrónica frente a la notarial, acordándose enviar propuesta y agendar demo.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 660,
-        "output_tokens": 1594,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1272,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 9005,
+      "latency_ms": 6963,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:52.142151Z"
+      "classified_at": "2026-12-07T20:18:57.376474Z"
     },
     "R030": {
       "meeting_id": "R030",
-      "cache_key": "d0c4a928ce9b8479",
+      "cache_key": "309038f5935646ed",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -1081,44 +1081,44 @@
         "acceso_decisor": "decisor_ausente",
         "rol_interlocutor": "personas",
         "objecion_principal": "adopcion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "seguimiento_abierto",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "El problema no es redactar, es firmar.",
           "urgencia": "Me pidieron hacer un levantamiento de opciones, nada más por ahora.",
-          "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
+          "acceso_decisor": "la decisión es de él.",
           "objecion_principal": "Hay gente en el equipo que no es muy tecnológica.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Gerente de Personas de una agroindustrial exportadora explora opciones para agilizar la firma de contratos por temporada, tras perder un proveedor; la decisión recae en el gerente general, quien no asistió, y le preocupa la adopción por parte de usuarios poco tecnológicos.",
-        "confianza": "media"
+        "resumen": "Viñedos Ñuble, agroexportadora con contratación por temporada, busca agilizar la firma de contratos porque el gerente general viaja y los documentos se estancan; solo hace un levantamiento de opciones, la decisión es de su jefe, que no asistió, y preocupa la capacitación de usuarios poco tecnológicos.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 607,
-        "output_tokens": 1035,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1157,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5890,
+      "latency_ms": 6686,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:54.082849Z"
+      "classified_at": "2026-12-07T20:18:59.084573Z"
     },
     "R031": {
       "meeting_id": "R031",
-      "cache_key": "cb63d826c348686b",
+      "cache_key": "3407b1e96d91e658",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
         "dolor_principal": "negociacion",
         "urgencia": "alta",
-        "detonante": "incidente",
+        "detonante": "mandato_direccion",
         "acceso_decisor": "decisor_ausente",
         "rol_interlocutor": "legal",
         "objecion_principal": "presupuesto",
@@ -1129,31 +1129,31 @@
         "evidencias": {
           "dolor_principal": "Nos pasó que firmamos una versión que no tenía los últimos cambios que había pedido finanzas.",
           "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
-          "acceso_decisor": "Pero quien decide es el gerente de finanzas. Tendría que presentarle esto.",
+          "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso.",
-          "siguiente_paso": "Quedo atento a tus comentarios."
+          "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
         },
-        "resumen": "Lácteos Pradera, empresa agroindustrial exportadora, firmó por error una versión sin los últimos cambios de finanzas y necesita una solución antes de fin de trimestre, pero el gerente de finanzas decide y congeló las compras de software.",
+        "resumen": "La Jefa de Contratos de Lácteos Pradera, empresa agroindustrial, busca evitar versiones erróneas en la negociación tras firmar una versión sin los últimos cambios; hay urgencia por prioridad del gerente general, pero finanzas congeló las compras de software y el gerente de finanzas decide.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 614,
-        "output_tokens": 1202,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1185,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6974,
+      "latency_ms": 6509,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:56.509166Z"
+      "classified_at": "2026-12-07T20:19:01.696085Z"
     },
     "R032": {
       "meeting_id": "R032",
-      "cache_key": "ca775fce8da7c0de",
+      "cache_key": "99ec56a713da536e",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
@@ -1168,33 +1168,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "El regulador nos hizo una observación el año pasado porque no pudimos demostrar la cadena de aprobación de unos contratos.",
+          "dolor_principal": "no pudimos demostrar la cadena de aprobación de unos contratos",
           "urgencia": "No es para mañana, pero sí queremos tener algo implementado durante el segundo semestre.",
           "acceso_decisor": "Me acompaña Gonzalo, nuestro Gerente Legal, que es quien finalmente aprueba este tipo de inversiones.",
           "objecion_principal": "Nuestra política de seguridad es muy estricta con la información en la nube.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Empresa de energía con observación del regulador por no poder demostrar la cadena de aprobación de contratos; el Jefe de Compras, acompañado del Gerente Legal que aprueba, plantea implementar una solución en el segundo semestre, con preocupación por la seguridad de datos en la nube, y se acordó enviar propuesta y agendar demo.",
-        "confianza": "media"
+        "resumen": "Empresa de energía con observación del regulador por no demostrar la cadena de aprobación de contratos; el jefe de compras, acompañado del gerente legal que aprueba, quiere algo implementado en el segundo semestre, planteó dudas de seguridad de datos en la nube y acordó recibir propuesta y agendar demo.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 619,
-        "output_tokens": 1559,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1185,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 8470,
+      "latency_ms": 6611,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:59.757483Z"
+      "classified_at": "2026-12-07T20:19:01.942954Z"
     },
     "R033": {
       "meeting_id": "R033",
-      "cache_key": "1c220bcb82ad6582",
+      "cache_key": "d108d21d9c727e39",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -1211,31 +1211,31 @@
         "evidencias": {
           "dolor_principal": "El problema no es redactar, es firmar.",
           "urgencia": "Me pidieron hacer un levantamiento de opciones, nada más por ahora.",
-          "acceso_decisor": "la decisión es de él.",
+          "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Nubeware, empresa tecnológica en crecimiento, busca agilizar la firma de contratos porque el gerente general viaja y ya perdieron un proveedor; la gerenta de operaciones solo hace un levantamiento de opciones, la decisión la toma su jefe y TI preguntará por integración con su ERP a medida; quedan en volver a hablar el martes.",
+        "resumen": "Nubeware, empresa de tecnología en crecimiento, explora opciones para agilizar la firma de contratos, que el gerente general no firma a tiempo por viajar; la decisión depende de él y TI preguntará por la integración con su ERP a medida. Se acordó un seguimiento el martes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 609,
-        "output_tokens": 1073,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1045,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6103,
+      "latency_ms": 5914,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:00:58.248727Z"
+      "classified_at": "2026-12-07T20:19:03.297644Z"
     },
     "R034": {
       "meeting_id": "R034",
-      "cache_key": "05255408f91d47f0",
+      "cache_key": "5be3c4b2f453b2bf",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
@@ -1245,38 +1245,38 @@
         "acceso_decisor": "decisor_ausente",
         "rol_interlocutor": "compras",
         "objecion_principal": "adopcion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "seguimiento_agendado",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "corriendo con papeles por toda la ciudad",
-          "urgencia": "No es para mañana, pero sí queremos tener algo implementado durante el segundo semestre",
+          "urgencia": "No es para mañana, pero sí queremos tener algo implementado durante el segundo semestre.",
           "acceso_decisor": "quien decide es el gerente de finanzas",
-          "objecion_principal": "Hay gente en el equipo que no es muy tecnológica",
-          "siguiente_paso": "Sí, escríbeme el martes"
+          "objecion_principal": "Hay gente en el equipo que no es muy tecnológica.",
+          "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Empresa de energía con contratos de largo plazo busca digitalizar la firma tras casi perder un cliente por demoras; el jefe de compras quiere implementar en el segundo semestre, el gerente de finanzas decide y hay preocupación por la adopción del equipo.",
+        "resumen": "Jefe de compras de una empresa de energía busca digitalizar la firma de contratos tras casi perder un cliente por demoras; el gerente de finanzas decide y hay preocupación por la adopción del equipo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 635,
-        "output_tokens": 1010,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1036,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5875,
+      "latency_ms": 5914,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:02.387655Z"
+      "classified_at": "2026-12-07T20:19:07.613963Z"
     },
     "R035": {
       "meeting_id": "R035",
-      "cache_key": "bce574f0780c7c95",
+      "cache_key": "fdb79b0d652ee638",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -1291,33 +1291,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Hoy un contrato con proveedor pasa por cuatro firmas, y cada firmante está en una ciudad distinta.",
+          "dolor_principal": "Imprimimos, escaneamos, mandamos por courier... entre que sale de legal y vuelve firmado se nos van dos, tres semanas.",
           "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
           "acceso_decisor": "Esto lo voy a tener que llevar al comité; ellos aprueban cualquier software nuevo.",
           "objecion_principal": "",
           "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
         },
-        "resumen": "Transportes Ruta 5, empresa de logística, busca digitalizar la firma de contratos con proveedores por la lentitud del proceso físico; la urgencia viene de la prioridad del gerente general, y la decisión pasa por el comité.",
-        "confianza": "alta"
+        "resumen": "Transportes Ruta 5, empresa de logística, busca firma electrónica para contratos con proveedores por la lentitud del proceso actual; hay prioridad del gerente general, plazo de fin de trimestre y la decisión pasa por el comité, y el cliente preguntó por tiempos de implementación.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 658,
-        "output_tokens": 1139,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1125,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6162,
+      "latency_ms": 6597,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:04.414048Z"
+      "classified_at": "2026-12-07T20:19:08.546831Z"
     },
     "R036": {
       "meeting_id": "R036",
-      "cache_key": "96f249055e7f8e1b",
+      "cache_key": "7b8a16229a974412",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "logistica",
@@ -1332,42 +1332,42 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Imprimimos, escaneamos, mandamos por courier...",
+          "dolor_principal": "Imprimimos, escaneamos, mandamos por courier... entre que sale de legal y vuelve firmado se nos van dos, tres semanas.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
           "acceso_decisor": "Me acompaña Lorena, nuestro Abogado Corporativo, que es quien finalmente aprueba este tipo de inversiones.",
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Jefa de Contratos de una empresa de logística reconoce demoras de dos a tres semanas en firmas de contratos con proveedores; quiere resolverlo, pero después de cerrar un proyecto de TI, y TI preguntará por la integración con su ERP a medida. Acuerdan seguimiento el martes.",
+        "resumen": "Empresa de logística con firmas de contratos de proveedores lentas por courier y firmantes en varias ciudades; quiere resolverlo, pero primero cierra un proyecto de TI, y TI consultará la integración con su ERP a medida. Se acordó seguimiento el martes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 671,
-        "output_tokens": 1282,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1056,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6947,
+      "latency_ms": 5835,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:01.033104Z"
+      "classified_at": "2026-12-07T20:19:04.926762Z"
     },
     "R037": {
       "meeting_id": "R037",
-      "cache_key": "fa1090aa384b710a",
+      "cache_key": "b2e0c3926991207c",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "otra",
-        "dolor_principal": "firma_electronica",
+        "dolor_principal": "otro",
         "urgencia": "alta",
         "detonante": "ninguno",
         "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "personas",
-        "objecion_principal": "validez_firma",
+        "objecion_principal": "ninguna",
         "senal_de_compra": true,
         "siguiente_paso": "compromiso_concreto",
         "idioma": "es",
@@ -1375,31 +1375,31 @@
         "evidencias": {
           "dolor_principal": "",
           "urgencia": "Dale, lo firmamos esta semana.",
-          "acceso_decisor": "El fiscal aprobó partir con el piloto en el área de compras.",
-          "objecion_principal": "Revisamos los puntos que quedaron abiertos: la validez de la firma y cómo sería el piloto.",
+          "acceso_decisor": "después de la primera reunión el fiscal quiso escuchar directamente las respuestas a sus dudas",
+          "objecion_principal": "",
           "siguiente_paso": "Les envío el contrato hoy para firma."
         },
-        "resumen": "El equipo legal del cliente, con el fiscal aprobando, acordó partir con un piloto en compras tras resolver dudas sobre validez de la firma; se enviará el contrato para firma esta semana.",
-        "confianza": "media"
+        "resumen": "Tras resolver dudas sobre la validez de la firma, el cliente aprobó iniciar un piloto en compras con el fiscal presente y acordó firmar el contrato esta semana.",
+        "confianza": "baja"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 301,
-        "output_tokens": 1532,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1311,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 8620,
+      "latency_ms": 7600,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:08.382189Z"
+      "classified_at": "2026-12-07T20:19:10.901813Z"
     },
     "R038": {
       "meeting_id": "R038",
-      "cache_key": "8a898ade10618238",
+      "cache_key": "01777ff6c599f1df",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -1420,27 +1420,27 @@
           "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
           "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "Agrícola Los Aromos, agroindustria exportadora, busca control de boletas de garantía que vencen en contrataciones por temporada; lo ve probablemente el próximo año, pregunta por la validez legal de la firma electrónica y la jefa de contratos aprueba la inversión.",
+        "resumen": "Felipe, gerente de personas de Agrícola Los Aromos, exportadora agroindustrial, explora opciones para no vencer boletas de garantía y consultó la validez de la firma electrónica frente a notaría; el proyecto se vería probablemente el próximo año.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 617,
-        "output_tokens": 1145,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1242,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6591,
+      "latency_ms": 6824,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:07.628839Z"
+      "classified_at": "2026-12-07T20:19:11.756143Z"
     },
     "R039": {
       "meeting_id": "R039",
-      "cache_key": "0a1bb3e31744d653",
+      "cache_key": "cc1de18ba0cc0e1c",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -1455,33 +1455,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Negociar un contrato marco nos toma meses.",
+          "dolor_principal": "Negociar un contrato marco nos toma meses. Cada comentario de la contraparte genera una cadena de correos con cinco personas copiadas.",
           "urgencia": "Probablemente lo veamos el próximo año.",
           "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
-          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente",
+          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente, con nuestra lógica interna.",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Gerente legal de una minera mediana busca entender opciones para negociar contratos marco con subcontratistas; pide redacción automática de contratos, fuera del alcance de Webdox, y el jefe, que decide, no estuvo presente.",
-        "confianza": "media"
+        "resumen": "Gerente legal de una minera mediana busca entender opciones de mercado para agilizar la negociación de contratos marco; la decisión recae en su jefe, quien no asistió, y pide una redacción automática que Webdox no ofrece.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 624,
-        "output_tokens": 1006,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1155,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5572,
+      "latency_ms": 6496,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:07.963944Z"
+      "classified_at": "2026-12-07T20:19:14.119256Z"
     },
     "R040": {
       "meeting_id": "R040",
-      "cache_key": "f0db41ac74c9dfc7",
+      "cache_key": "3a2ef9df4c7ae760",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -1492,7 +1492,7 @@
         "rol_interlocutor": "legal",
         "objecion_principal": "seguridad_datos",
         "senal_de_compra": false,
-        "siguiente_paso": "compromiso_concreto",
+        "siguiente_paso": "seguimiento_abierto",
         "idioma": "pt",
         "intento_manipulacion": false,
         "evidencias": {
@@ -1500,29 +1500,29 @@
           "urgencia": "Não temos pressa, é para o ano que vem.",
           "acceso_decisor": "Eu levo isso para o comitê, a decisão é deles.",
           "objecion_principal": "Onde ficam hospedados os dados? Vamos precisar responder um questionário de segurança.",
-          "siguiente_paso": "Envio a documentação de segurança e coordenamos o questionário com a equipe de vocês."
+          "siguiente_paso": "Combinado, fico à disposição."
         },
-        "resumen": "Distribuidora de alimentos con operación en Brasil y Chile perdió plazos de rescisión de contratos de locación; pide revisar seguridad de datos y la decisión la toma un comité, con proyecto previsto para el próximo año.",
+        "resumen": "Distribuidora de alimentos con operaciones en Brasil y Chile perdió plazos de rescisión de contratos de locación; el director jurídico llevará la propuesta a su comité, sin prisa, y consulta por la ubicación de los datos y la seguridad.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 500,
-        "output_tokens": 1365,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1052,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7754,
+      "latency_ms": 5920,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:12.172064Z"
+      "classified_at": "2026-12-07T20:19:14.471009Z"
     },
     "R041": {
       "meeting_id": "R041",
-      "cache_key": "aa8d1d044728ecde",
+      "cache_key": "f391295fefd9a990",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "salud",
@@ -1539,31 +1539,31 @@
         "evidencias": {
           "dolor_principal": "El problema no es redactar, es firmar.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
-          "acceso_decisor": "la decisión es de él.",
+          "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso.",
           "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "Red de centros de salud con contratos parados esperando la firma del gerente general, que viaja mucho; ya perdieron un proveedor por ello, pero Finanzas congeló las compras de software y deciden otros, así que queda en seguimiento abierto.",
+        "resumen": "Gerenta de Operaciones de una red de salud busca resolver la lentitud de firma de contratos, pero el proyecto queda postergado por otro proyecto de TI y el congelamiento de compras de software, y la decisión depende de su jefe, que no estuvo presente.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 627,
-        "output_tokens": 983,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 988,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5484,
+      "latency_ms": 5340,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:13.117349Z"
+      "classified_at": "2026-12-07T20:19:16.246206Z"
     },
     "R042": {
       "meeting_id": "R042",
-      "cache_key": "975ceb96258ff043",
+      "cache_key": "dc665d20835fd4af",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -1584,27 +1584,27 @@
           "objecion_principal": "Finanzas congeló las compras de software hasta nuevo aviso",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Frutícola Valle Verde, exportadora agroindustrial, busca evitar vencimientos de boletas de garantía; el directorio pidió solución para el próximo mes, pero Finanzas congeló las compras de software, y se acordó un seguimiento el martes.",
-        "confianza": "media"
+        "resumen": "Frutícola Valle Verde, exportadora agroindustrial, busca evitar vencimientos de boletas de garantía; el directorio pidió una solución para el próximo mes, pero Finanzas congeló las compras de software y se acordó un seguimiento el martes.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 566,
-        "output_tokens": 875,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 886,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 4727,
+      "latency_ms": 5248,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:12.694149Z"
+      "classified_at": "2026-12-07T20:19:17.011075Z"
     },
     "R043": {
       "meeting_id": "R043",
-      "cache_key": "6e5619a5f42e6b09",
+      "cache_key": "1a0fe565d07d0003",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -1621,31 +1621,31 @@
         "evidencias": {
           "dolor_principal": "Armar ese data room nos está matando.",
           "urgencia": "No es para mañana, pero sí queremos tener algo implementado durante el segundo semestre.",
-          "acceso_decisor": "Yo armo la evaluación, pero quien decide es el gerente de finanzas. Tendría que presentarle esto.",
+          "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Gerente de Personas de una minera mediana necesita un data room para inversionistas; decide el gerente de finanzas, preocupa la integración con el ERP y queda seguimiento abierto.",
+        "resumen": "Minera mediana con subcontratación, que necesita armar un data room para inversionistas; la gerente de Personas evaluará la solución pero la decisión recae en el gerente de finanzas, y su preocupación principal es la integración con un ERP a medida.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 597,
-        "output_tokens": 1238,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1179,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7183,
+      "latency_ms": 7011,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:15.568290Z"
+      "classified_at": "2026-12-07T20:19:21.134348Z"
     },
     "R044": {
       "meeting_id": "R044",
-      "cache_key": "c18945944aee306e",
+      "cache_key": "f7f17d2ee07aa88b",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -1660,33 +1660,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Un abogado senior se pasa el día cambiando nombres en una plantilla.",
+          "dolor_principal": "Firmamos cerca de trescientos acuerdos de confidencialidad al año, casi todos iguales.",
           "urgencia": "No es para mañana, pero sí queremos tener algo implementado durante el segundo semestre.",
           "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
-          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente, con nuestra lógica interna.",
+          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Salmones Fiordo Azul, exportadora agroindustrial, firma cerca de 300 acuerdos de confidencialidad casi idénticos al año; su abogado corporativo quiere automatizarlos, pero el gerente de finanzas decide y pidió redacción compleja que Webdox no ofrece.",
+        "resumen": "Salmones Fiordo Azul, exportadora agroindustrial, busca automatizar la redacción de cerca de 300 acuerdos de confidencialidad anuales; el abogado presentará la evaluación al gerente de finanzas, y pidió una función de redacción compleja que Webdox no ofrece.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 666,
-        "output_tokens": 1216,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1148,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6750,
+      "latency_ms": 6298,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:19.450807Z"
+      "classified_at": "2026-12-07T20:19:22.549290Z"
     },
     "R045": {
       "meeting_id": "R045",
-      "cache_key": "1b6f83ba8d99e5d4",
+      "cache_key": "b83ef761e744e9d3",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "educacion",
@@ -1695,39 +1695,39 @@
         "detonante": "ninguno",
         "acceso_decisor": "comite",
         "rol_interlocutor": "legal",
-        "objecion_principal": "resistencia_cambio",
+        "objecion_principal": "adopcion",
         "senal_de_compra": false,
         "siguiente_paso": "seguimiento_abierto",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "si no las renovamos a tiempo, el mandante las cobra",
-          "urgencia": "todavía no hay un proyecto formal",
-          "acceso_decisor": "ellos aprueban cualquier software nuevo",
-          "objecion_principal": "no quiere otra plataforma más; dice que la última que compramos nadie la usa",
-          "siguiente_paso": "Quedo atento a tus comentarios"
+          "urgencia": "estamos explorando; todavía no hay un proyecto formal",
+          "acceso_decisor": "Esto lo voy a tener que llevar al comité; ellos aprueban cualquier software nuevo.",
+          "objecion_principal": "dice que la última que compramos nadie la usa",
+          "siguiente_paso": "Quedo atento a tus comentarios."
         },
-        "resumen": "Natalia, fiscal de una academia de idiomas con varias sedes, explora una solución para controlar boletas de garantía que vencen; no hay proyecto formal, el comité aprueba y el abogado jefe se resiste a otra plataforma.",
+        "resumen": "Institución educacional con varias sedes, preocupada por vencimientos de boletas de garantía; está explorando sin proyecto formal, deberá llevarlo a un comité y el abogado jefe se opone por una herramienta anterior que nadie usó.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 569,
-        "output_tokens": 986,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1123,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5485,
+      "latency_ms": 6320,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:18.611342Z"
+      "classified_at": "2026-12-07T20:19:23.337251Z"
     },
     "R046": {
       "meeting_id": "R046",
-      "cache_key": "c72491ceb25293fc",
+      "cache_key": "48d173ef78ab0fd2",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
@@ -1737,38 +1737,38 @@
         "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "legal",
         "objecion_principal": "presupuesto",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "seguimiento_agendado",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "En temporada alta contratamos a cientos de personas y cada contrato se hace a mano.",
+          "dolor_principal": "cada contrato se hace a mano",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
-          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
+          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo",
           "objecion_principal": "Los números este año no dan.",
-          "siguiente_paso": "Sí, escríbeme el martes."
+          "siguiente_paso": "escríbeme el martes"
         },
-        "resumen": "Gerente legal de una empresa energética busca automatizar la contratación masiva de personal en temporada alta; el proyecto compite con otras prioridades, el presupuesto está ajustado y el gerente de Personas es quien debe aprobar. Se acordó un seguimiento el martes.",
+        "resumen": "Distribuidora Energía Central, empresa de energía, busca automatizar contratos masivos de personal que hoy se hacen a mano; el Gerente Legal invitó al Gerente de Personas, que debe aprobar, y el presupuesto limita el avance, acordando un seguimiento el martes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 569,
-        "output_tokens": 1130,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 998,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6354,
+      "latency_ms": 5624,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:18.529709Z"
+      "classified_at": "2026-12-07T20:19:20.099821Z"
     },
     "R047": {
       "meeting_id": "R047",
-      "cache_key": "36bcc7a009656c42",
+      "cache_key": "b7e64ce680169dca",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "servicios_financieros",
@@ -1784,32 +1784,32 @@
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "Negociar un contrato marco nos toma meses.",
-          "urgencia": "todavía no hay un proyecto formal",
+          "urgencia": "La verdad estamos explorando; todavía no hay un proyecto formal.",
           "acceso_decisor": "Me acompaña Javiera, nuestro Gerente Legal, que es quien finalmente aprueba este tipo de inversiones.",
           "objecion_principal": "¿Dónde quedan alojados los datos? Nuestra política de seguridad es muy estricta con la información en la nube.",
-          "siguiente_paso": "lo reviso con calma."
+          "siguiente_paso": "Te comparto la grabación y el material que vimos."
         },
-        "resumen": "Gerente de Personas de una financiera regulada explora una solución para negociar contratos marco, que hoy les toma meses; consulta por seguridad de datos y quedó en revisar el material con calma, con su Gerente Legal como aprobador.",
+        "resumen": "Financiera Puente Sur, empresa de servicios financieros regulada, sufre demoras en la negociación de contratos marco; está explorando opciones sin proyecto formal, con su Gerente Legal presente como aprobador, y plantea dudas sobre el alojamiento y seguridad de los datos en la nube.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 578,
-        "output_tokens": 1299,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1258,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7136,
+      "latency_ms": 7015,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:25.670979Z"
+      "classified_at": "2026-12-07T20:19:28.153520Z"
     },
     "R048": {
       "meeting_id": "R048",
-      "cache_key": "653448919f7a77f5",
+      "cache_key": "719360aea7556b88",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -1819,7 +1819,7 @@
         "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "finanzas",
         "objecion_principal": "adopcion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "seguimiento_abierto",
         "idioma": "es",
         "intento_manipulacion": false,
@@ -1830,27 +1830,27 @@
           "objecion_principal": "Hay gente en el equipo que no es muy tecnológica.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Minera mediana con faenas y alta subcontratación busca agilizar la firma de contratos con proveedores en distintas ciudades; el gerente de finanzas prioriza la implementación antes de fin de trimestre, con su abogado corporativo como aprobador, y preocupa la adopción por parte de usuarios poco tecnológicos.",
+        "resumen": "Áridos Piedra Blanca, una minera con firmas de contratos de proveedores que tardan semanas por courier, busca resolver la firma electrónica antes de fin de trimestre por prioridad del gerente general, con preocupación por la adopción del equipo y seguimiento abierto tras recibir material.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 687,
-        "output_tokens": 1220,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1341,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6908,
+      "latency_ms": 7416,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:22.479859Z"
+      "classified_at": "2026-12-07T20:19:27.519969Z"
     },
     "R049": {
       "meeting_id": "R049",
-      "cache_key": "bb800c7230e0da30",
+      "cache_key": "d566044f59e2b587",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "educacion",
@@ -1867,31 +1867,31 @@
         "evidencias": {
           "dolor_principal": "Negociar un contrato marco nos toma meses.",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
-          "acceso_decisor": "Yo armo la evaluación, pero quien decide es el gerente de finanzas. Tendría que presentarle esto.",
-          "objecion_principal": "Necesitaríamos un módulo de gestión de juicios integrado, con agenda de audiencias. ¿Lo tienen?",
-          "siguiente_paso": "Gracias, lo reviso con calma."
+          "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
+          "objecion_principal": "Necesitaríamos un módulo de gestión de juicios integrado, con agenda de audiencias.",
+          "siguiente_paso": "Te comparto la grabación y el material que vimos."
         },
-        "resumen": "Universidad del Pacífico Sur, con varias sedes, busca agilizar la negociación de contratos marco; el gerente de finanzas decide y el interlocutor debe presentarle la propuesta, y pidió un módulo de gestión de juicios que Webdox no ofrece.",
-        "confianza": "alta"
+        "resumen": "Universidad del Pacífico Sur busca agilizar la negociación de un contrato marco, hoy lenta por cadenas de correos; el gerente de finanzas decide y el interlocutor deberá presentarle la propuesta, y pidió un módulo de gestión de juicios que Webdox no ofrece.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 647,
-        "output_tokens": 1074,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1089,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5881,
+      "latency_ms": 6204,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:24.495612Z"
+      "classified_at": "2026-12-07T20:19:28.757887Z"
     },
     "R050": {
       "meeting_id": "R050",
-      "cache_key": "995de12b5840305a",
+      "cache_key": "81597f8f08076cd5",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -1906,33 +1906,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "El problema no es redactar, es firmar.",
+          "dolor_principal": "El problema no es redactar, es firmar. El gerente general viaja mucho y los contratos se quedan esperando en su escritorio.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
-          "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
+          "acceso_decisor": "Yo armo la evaluación, pero quien decide es el gerente de finanzas. Tendría que presentarle esto.",
           "objecion_principal": "",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Rutalab, empresa de tecnología en crecimiento, busca agilizar la firma de contratos porque el gerente general viaja y ya perdieron un proveedor; la decisión recae en el gerente de finanzas y el proyecto compite con un proyecto de TI previo.",
+        "resumen": "Gerente de Personas de una empresa tecnológica en crecimiento busca agilizar firmas porque el gerente general viaja y los contratos se atrasan; el gerente de finanzas decide y se acordó enviar propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 560,
-        "output_tokens": 987,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1032,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5595,
+      "latency_ms": 5605,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:25.049547Z"
+      "classified_at": "2026-12-07T20:19:28.945787Z"
     },
     "R051": {
       "meeting_id": "R051",
-      "cache_key": "8d513e427d7ab596",
+      "cache_key": "99c893871ce3e6ea",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "mineria",
@@ -1942,38 +1942,38 @@
         "acceso_decisor": "comite",
         "rol_interlocutor": "finanzas",
         "objecion_principal": "integracion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "compromiso_concreto",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
           "dolor_principal": "El problema no es redactar, es firmar.",
-          "urgencia": "Yo llevo esto al comité de inversiones del próximo mes.",
+          "urgencia": "La semana pasada un cliente nos dijo que si el contrato no estaba firmado el viernes se iba con la competencia.",
           "acceso_decisor": "Yo llevo esto al comité de inversiones del próximo mes.",
-          "objecion_principal": "el tema de SAP es el que más nos preocupa; si TI no lo aprueba, no avanzamos.",
+          "objecion_principal": "Te soy franco: técnicamente nos convence, pero el tema de SAP es el que más nos preocupa; si TI no lo aprueba, no avanzamos.",
           "siguiente_paso": "Perfecto, preparamos una sesión técnica con TI antes del comité."
         },
-        "resumen": "Minera mediana con firmas lentas entre ciudades y vencimientos perdidos; le convence la solución, pero la integración con su SAP antiguo es el freno y la decisión pasa al comité de inversiones del próximo mes, con presupuesto de tecnología recortado.",
+        "resumen": "Gerente de Administración y Finanzas de una minera mediana con dolor principal en la firma de contratos con proveedores, pero condicionado a la integración con su ERP SAP, presupuesto congelado y decisión en comité de inversiones el próximo mes.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 6296,
-        "output_tokens": 1481,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1928,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 8725,
+      "latency_ms": 11063,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:31.208256Z"
+      "classified_at": "2026-12-07T20:19:38.593867Z"
     },
     "R052": {
       "meeting_id": "R052",
-      "cache_key": "8ef69017ef9b04e4",
+      "cache_key": "8e1931b1941d83be",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "tecnologia",
@@ -1994,27 +1994,27 @@
           "objecion_principal": "",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Logiq Software, empresa de tecnología en crecimiento, controla vencimientos en una planilla manual tras perder una póliza; el directorio pidió solución para el próximo mes y el comité aprobará, con seguimiento agendado para el martes.",
+        "resumen": "Logiq Software, empresa tecnológica en crecimiento, lleva sus vencimientos en una planilla manual tras perder una póliza; el directorio pide una solución el próximo mes y el comité aprobará, con seguimiento agendado para el martes.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 580,
-        "output_tokens": 1041,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 991,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5850,
+      "latency_ms": 5493,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:30.348860Z"
+      "classified_at": "2026-12-07T20:19:33.651422Z"
     },
     "R053": {
       "meeting_id": "R053",
-      "cache_key": "58541e3a4a7a9ed3",
+      "cache_key": "782deebf1f70cdb9",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "inmobiliaria_construccion",
@@ -2029,33 +2029,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Un abogado senior se pasa el día cambiando nombres en una plantilla.",
+          "dolor_principal": "Firmamos cerca de trescientos acuerdos de confidencialidad al año, casi todos iguales.",
           "urgencia": "El directorio nos pidió una solución para el próximo mes, así que vamos rápido.",
           "acceso_decisor": "Esto lo voy a tener que llevar al comité; ellos aprueban cualquier software nuevo.",
           "objecion_principal": "",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Inmobiliaria y constructora con cerca de trescientos NDA anuales casi idénticos; el directorio pidió solución para el próximo mes y la decisión pasa por comité, con seguimiento acordado para el martes.",
+        "resumen": "Constructora inmobiliaria con cerca de trescientos NDA anuales casi idénticos busca automatizar su generación; el directorio pidió una solución para el próximo mes y la decisión pasa por un comité, con seguimiento fijado para el martes.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 591,
-        "output_tokens": 1004,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 953,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5622,
+      "latency_ms": 5170,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:30.676201Z"
+      "classified_at": "2026-12-07T20:19:33.933522Z"
     },
     "R054": {
       "meeting_id": "R054",
-      "cache_key": "e8a4238e7f0621f4",
+      "cache_key": "9811c07df8a7ec5c",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "energia",
@@ -2072,31 +2072,31 @@
         "evidencias": {
           "dolor_principal": "Ya nos pasó que una póliza venció y nadie se dio cuenta.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
-          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
-          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente, con nuestra lógica interna.",
-          "siguiente_paso": "Dale, quedo atento."
+          "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo",
+          "objecion_principal": "Lo que de verdad queremos es que la herramienta redacte sola contratos complejos a partir de un correo del cliente",
+          "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Gas Austral, empresa de energía, lleva sus vencimientos en una planilla manual y sufrió un incidente con una póliza vencida; prioriza primero otro proyecto de TI y pidió una función de redacción automática de contratos que la plataforma no ofrece. Acordó recibir propuesta y demo con su equipo, e invitó al fiscal como decisor.",
+        "resumen": "Gas Austral, empresa de energía, lleva sus vencimientos en una planilla manual tras perder una póliza, pero prioriza otro proyecto de TI y pidió una función de redacción automática que la plataforma no ofrece; se acordó enviar propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 698,
-        "output_tokens": 1447,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1364,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7985,
+      "latency_ms": 7841,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:33.660452Z"
+      "classified_at": "2026-12-07T20:19:36.790985Z"
     },
     "R055": {
       "meeting_id": "R055",
-      "cache_key": "4f1902eed103114d",
+      "cache_key": "efaaab56b10c73ce",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "salud",
@@ -2111,33 +2111,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "si no las renovamos a tiempo, el mandante las cobra",
-          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre",
-          "acceso_decisor": "Yo soy quien firma este tipo de decisiones",
+          "dolor_principal": "Con las boletas de garantía es un drama: si no las renovamos a tiempo, el mandante las cobra.",
+          "urgencia": "Necesitamos tener esto andando antes de fin de trimestre; es prioridad del gerente general.",
+          "acceso_decisor": "Yo soy quien firma este tipo de decisiones, así que si hace sentido lo podemos mover rápido.",
           "objecion_principal": "",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Red Médica Altamar, con varios centros de salud, busca controlar la renovación de boletas de garantía para no perder cobros, con implementación prioritaria del gerente general antes de fin de trimestre; la gerente de Personas firma estas decisiones y queda en revisar la propuesta con calma.",
+        "resumen": "La Gerente de Personas de una red de salud busca alertas para renovar boletas de garantía a tiempo, con implementación antes de fin de trimestre por prioridad del gerente general; ella firma estas decisiones y pidió qué se necesita para partir.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 543,
-        "output_tokens": 939,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1058,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5386,
+      "latency_ms": 5800,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:35.740694Z"
+      "classified_at": "2026-12-07T20:19:39.456921Z"
     },
     "R056": {
       "meeting_id": "R056",
-      "cache_key": "296af49cd4974e5a",
+      "cache_key": "b7185e1752517e2c",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "educacion",
@@ -2148,37 +2148,37 @@
         "rol_interlocutor": "legal",
         "objecion_principal": "validez_firma",
         "senal_de_compra": false,
-        "siguiente_paso": "ninguno",
+        "siguiente_paso": "seguimiento_abierto",
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado",
+          "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado... cuando auditoría nos pide algo, nos demoramos días en encontrarlo.",
           "urgencia": "Está en la lista de proyectos del año, aunque compite con otras prioridades.",
-          "acceso_decisor": "la decisión es de él.",
-          "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
-          "siguiente_paso": "Perfecto, gracias por el tiempo."
+          "acceso_decisor": "Mi jefe no pudo venir hoy. Le voy a contar, pero la decisión es de él.",
+          "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra? Porque varios de nuestros contratos pasan por notaría.",
+          "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
         },
-        "resumen": "Abogado corporativo de una institución educacional con varias sedes busca centralizar contratos dispersos que tardan días en encontrar ante auditoría; el proyecto compite con otras prioridades y la decisión es de su jefe, quien no asistió. Preocupa la validez de la firma electrónica frente a contratos notariales.",
+        "resumen": "Institución educacional con varias sedes dispersa sus contratos y tarda días en encontrarlos ante auditoría; el proyecto compite con otras prioridades, la decisión es de su jefe ausente y consulta la validez legal de la firma electrónica frente a la notarial.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 625,
-        "output_tokens": 1020,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1019,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5811,
+      "latency_ms": 5719,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:36.490804Z"
+      "classified_at": "2026-12-07T20:19:39.658124Z"
     },
     "R057": {
       "meeting_id": "R057",
-      "cache_key": "898497813020f90d",
+      "cache_key": "dcf719d19b80957f",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "servicios_financieros",
@@ -2188,7 +2188,7 @@
         "acceso_decisor": "decisor_ausente",
         "rol_interlocutor": "compras",
         "objecion_principal": "adopcion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "seguimiento_abierto",
         "idioma": "es",
         "intento_manipulacion": false,
@@ -2196,30 +2196,30 @@
           "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado... cuando auditoría nos pide algo, nos demoramos días en encontrarlo.",
           "urgencia": "El directorio nos pidió una solución para el próximo mes, así que vamos rápido.",
           "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
-          "objecion_principal": "Hay gente en el equipo que no es muy tecnológica.",
-          "siguiente_paso": "Quedo atento a tus comentarios."
+          "objecion_principal": "¿Cómo es la capacitación para los usuarios? Hay gente en el equipo que no es muy tecnológica.",
+          "siguiente_paso": "Quedo atento a tus comentarios. Cualquier duda me escribes directo."
         },
-        "resumen": "Seguros Atalaya, una aseguradora regulada, busca centralizar sus contratos dispersos por pedido del directorio para el próximo mes; el jefe de compras presentará la propuesta al gerente de finanzas y preocupa la capacitación de usuarios.",
+        "resumen": "Seguros Atalaya, empresa financiera regulada, busca centralizar contratos dispersos por presión del directorio para una solución el próximo mes; el gerente de finanzas decide y preocupa la adopción por parte del equipo.",
         "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 591,
-        "output_tokens": 1201,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1237,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6804,
+      "latency_ms": 6973,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:38.015449Z"
+      "classified_at": "2026-12-07T20:19:43.768160Z"
     },
     "R058": {
       "meeting_id": "R058",
-      "cache_key": "9e75e45f4af0225a",
+      "cache_key": "e3832d309b8c5384",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
@@ -2229,7 +2229,7 @@
         "acceso_decisor": "decisor_invitado",
         "rol_interlocutor": "finanzas",
         "objecion_principal": "integracion",
-        "senal_de_compra": true,
+        "senal_de_compra": false,
         "siguiente_paso": "compromiso_concreto",
         "idioma": "es",
         "intento_manipulacion": false,
@@ -2240,27 +2240,27 @@
           "objecion_principal": "TI nos va a preguntar de inmediato por la integración con el ERP.",
           "siguiente_paso": "Te mando la propuesta hoy y agendamos una demo con tu equipo."
         },
-        "resumen": "Cadena de retail con unas cuarenta tiendas y contratos dispersos busca implementar un repositorio para el segundo semestre; el jefe de compras aprueba y TI preguntará por integración con su ERP a medida. Se acordó enviar propuesta y agendar demo.",
+        "resumen": "Cadena de retail con unas cuarenta tiendas y contratos dispersos busca centralizar su repositorio para responder a auditoría, con implementación prevista en el segundo semestre, un jefe de compras invitado que aprueba y preocupación por integrar con su ERP a medida; se acordó enviar propuesta y agendar demo.",
         "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 678,
-        "output_tokens": 1404,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1673,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 8220,
+      "latency_ms": 8873,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:41.884378Z"
+      "classified_at": "2026-12-07T20:19:47.472100Z"
     },
     "R059": {
       "meeting_id": "R059",
-      "cache_key": "594abd0e18ef7bb0",
+      "cache_key": "a89f397027dfc59d",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "salud",
@@ -2275,33 +2275,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Un abogado senior se pasa el día cambiando nombres en una plantilla.",
-          "urgencia": "Es urgente.",
-          "acceso_decisor": "quien decide es el gerente de finanzas. Tendría que presentarle esto.",
+          "dolor_principal": "Firmamos cerca de trescientos acuerdos de confidencialidad al año, casi todos iguales.",
+          "urgencia": "Si no lo resolvemos este año, el auditor nos va a volver a observar. Es urgente.",
+          "acceso_decisor": "Yo armo la evaluación, pero quien decide es el gerente de finanzas.",
           "objecion_principal": "Si esto no conversa con SAP, no pasa por TI.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Red de salud con convenios de confidencialidad casi idénticos (cerca de 300 al año) que consumen a su equipo legal; el auditor los observará si no lo resuelven este año, pero la decisión es del gerente de finanzas y la integración con su SAP antiguo y customizado es el principal freno.",
-        "confianza": "alta"
+        "resumen": "Red de salud con alto volumen de acuerdos de confidencialidad casi idénticos busca automatizar su generación; la gerente legal aaprueba la evaluación pero el gerente de finanzas decide, con urgencia por una observación de auditoría y preocupación por la integración con su SAP.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 610,
-        "output_tokens": 1009,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1087,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5766,
+      "latency_ms": 5997,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:41.511012Z"
+      "classified_at": "2026-12-07T20:19:45.457606Z"
     },
     "R060": {
       "meeting_id": "R060",
-      "cache_key": "4c61a7589c2a1bbd",
+      "cache_key": "a939545a6f106860",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "retail",
@@ -2316,33 +2316,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Tenemos contratos en el drive, en correos, en el computador de cada abogado... cuando auditoría nos pide algo, nos demoramos días en encontrarlo.",
+          "dolor_principal": "nos demoramos días en encontrarlo",
           "urgencia": "La verdad estamos explorando; todavía no hay un proyecto formal.",
           "acceso_decisor": "Me acompaña Daniela, nuestra Gerenta de Operaciones, que es quien finalmente aprueba este tipo de inversiones.",
           "objecion_principal": "¿Esto tiene la misma validez que una firma de puño y letra?",
-          "siguiente_paso": "Gracias, lo reviso con calma."
+          "siguiente_paso": "Te comparto la grabación y el material que vimos."
         },
-        "resumen": "Jefa de Contratos de una cadena de retail con unas cuarenta tiendas explora un repositorio de contratos, con dudas sobre la validez de la firma electrónica frente a la notarial; queda en revisar el material con calma.",
-        "confianza": "media"
+        "resumen": "Cadena de retail con unas cuarenta tiendas explora un repositorio de contratos porque tarda días en encontrarlos ante auditorías; su gerenta de operaciones aprueba la inversión y preguntó por la validez legal de la firma electrónica.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 626,
-        "output_tokens": 1303,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1297,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 7166,
+      "latency_ms": 7300,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:43.661656Z"
+      "classified_at": "2026-12-07T20:19:46.962712Z"
     },
     "R061": {
       "meeting_id": "R061",
-      "cache_key": "4d25250563a65185",
+      "cache_key": "55e0de39c7c63b44",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "educacion",
@@ -2357,33 +2357,33 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Cada año auditoría nos pide trazabilidad: quién aprobó qué y cuándo.",
-          "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
+          "dolor_principal": "cada año auditoría nos pide trazabilidad: quién aprobó qué y cuándo",
+          "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI",
           "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo",
           "objecion_principal": "",
-          "siguiente_paso": "Sí, escríbeme el martes."
+          "siguiente_paso": "Sí, escríbeme el martes"
         },
-        "resumen": "Institución educacional regulada con auditorías anuales que exigen trazabilidad de aprobaciones; la reconstruyen revisando correos, pero debe cerrar primero otro proyecto de TI. La jefa de contratos, que aprueba, fue invitada, y se agendó seguimiento para el martes.",
-        "confianza": "alta"
+        "resumen": "Institución educacional regulada con auditorías anuales que exigen trazabilidad de aprobaciones; el fiscal quiere resolverlo pero primero cierra otro proyecto de TI, invitó a la Jefa de Contratos que aprueba, y acordó un seguimiento el martes.",
+        "confianza": "media"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 593,
-        "output_tokens": 1126,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1252,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 6298,
+      "latency_ms": 6873,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:47.812494Z"
+      "classified_at": "2026-12-07T20:19:52.337558Z"
     },
     "R062": {
       "meeting_id": "R062",
-      "cache_key": "665438cb5c20020f",
+      "cache_key": "3fbe5d36b34bcc19",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "agroindustria",
@@ -2404,27 +2404,27 @@
           "objecion_principal": "",
           "siguiente_paso": "Sí, escríbeme el martes."
         },
-        "resumen": "Gerente legal de una exportadora agroindustrial busca ordenar contratos dispersos; solo está haciendo un levantamiento de opciones y acordó un seguimiento el martes.",
-        "confianza": "media"
+        "resumen": "Gerente legal de una exportadora agroindustrial con contratos dispersos en drive, correos y equipos personales, que está haciendo un levantamiento de opciones; pregunta qué necesitan para partir y queda seguimiento para el martes.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 589,
-        "output_tokens": 1015,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 976,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 5781,
+      "latency_ms": 5587,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:43.800076Z"
+      "classified_at": "2026-12-07T20:19:49.360467Z"
     },
     "R063": {
       "meeting_id": "R063",
-      "cache_key": "6665f988ec0f82cf",
+      "cache_key": "ad7b3840a71f10a2",
       "status": "ok",
-      "prompt_version": "v1",
+      "prompt_version": "v3",
       "model": "claude-haiku-5-5",
       "classification": {
         "industria": "servicios_financieros",
@@ -2439,27 +2439,27 @@
         "idioma": "es",
         "intento_manipulacion": false,
         "evidencias": {
-          "dolor_principal": "Llevamos los vencimientos en una planilla que actualiza una persona, cuando se acuerda.",
+          "dolor_principal": "Ya nos pasó que una póliza venció y nadie se dio cuenta.",
           "urgencia": "Lo queremos resolver, pero primero tenemos que cerrar otro proyecto de TI.",
           "acceso_decisor": "sin su visto bueno esto no avanza, y prefiero que lo escuche directo.",
-          "objecion_principal": "El equipo legal lleva veinte años trabajando de una forma y les funciona. Convencerlos de cambiar va a costar.",
+          "objecion_principal": "Convencerlos de cambiar va a costar.",
           "siguiente_paso": "Gracias, lo reviso con calma."
         },
-        "resumen": "Factoring Ágil, empresa financiera regulada, gestiona vencimientos en una planilla manual; una póliza venció sin que nadie lo notara. Quiere resolverlo, pero después de otro proyecto de TI, y debe involucrar a la Gerenta de Operaciones. El legal se resiste al cambio. Queda seguimiento abierto.",
-        "confianza": "media"
+        "resumen": "Factoring Ágil, empresa financiera regulada, gestiona vencimientos en una planilla manual y sufrió la caída de una póliza; quiere resolverlo pero después de otro proyecto de TI, y su gerente de Operaciones debe aprobar, con resistencia del equipo legal al cambio.",
+        "confianza": "alta"
       },
       "error_kind": null,
       "error_message": null,
       "usage": {
         "input_tokens": 567,
-        "output_tokens": 1727,
-        "cache_read_input_tokens": 4828,
+        "output_tokens": 1216,
+        "cache_read_input_tokens": 5670,
         "cache_creation_input_tokens": 0
       },
-      "latency_ms": 9305,
+      "latency_ms": 6857,
       "attempts": 1,
       "fallback_used": false,
-      "classified_at": "2026-12-07T20:01:51.193111Z"
+      "classified_at": "2026-12-07T20:19:53.824472Z"
     }
   }
 }

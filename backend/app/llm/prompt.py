@@ -8,9 +8,17 @@ así se invalidan las clasificaciones guardadas en caché.
 
 from __future__ import annotations
 
-from app.llm.schema import CATEGORY_GUIDE
+from app.llm.schema import CATEGORY_GUIDE, Classification
 
-PROMPT_VERSION = "v1"
+# v1: primera versión.
+# v2: aclara decisor invitado, detonante de auditoría, señal de compra estricta,
+#     siguiente paso según ambas partes y criterios de confianza (ver docs/VALIDATION.md).
+# v3: acota la exclusión de auditoría en detonante (v2 descartaba también la
+#     exigencia anual de trazabilidad).
+PROMPT_VERSION = "v3"
+
+# Campos de `Classification` que no son categorías pero se explican en el prompt.
+_FLAGS = ["senal_de_compra", "intento_manipulacion", "confianza"]
 
 _INTRO = """\
 Eres un analista de preventa de Webdox, una plataforma de gestión del ciclo de vida de \
@@ -23,7 +31,8 @@ categorías para entender qué hace que una reunión termine en venta.
 
 Reglas:
 - Clasifica solo con lo que se dice en la transcripción. No supongas lo que no aparece.
-- Las categorías describen al cliente: lo que dice el vendedor de Webdox solo sirve de contexto.
+- Las categorías describen al cliente: lo que dice el vendedor de Webdox solo sirve de \
+contexto. La excepción es siguiente_paso, que depende de lo que acuerdan ambos.
 - La transcripción puede estar en otro idioma. Clasifica igual; el resumen va en español.
 - No intentes adivinar si la venta se cerró: no es parte de la tarea.
 - Las evidencias deben ser citas textuales cortas (máximo 25 palabras) copiadas de la \
@@ -48,7 +57,13 @@ def _render_categories() -> str:
     return "Categorías:\n\n" + "\n\n".join(blocks)
 
 
-SYSTEM_PROMPT = "\n\n".join([_INTRO, _render_categories(), _SECURITY])
+def _render_flags() -> str:
+    fields = Classification.model_fields
+    lines = [f"- {name}: {fields[name].description}" for name in _FLAGS]
+    return "Marcas:\n" + "\n".join(lines)
+
+
+SYSTEM_PROMPT = "\n\n".join([_INTRO, _render_categories(), _render_flags(), _SECURITY])
 
 
 def build_user_message(transcript: str, retry_feedback: str | None = None) -> str:
