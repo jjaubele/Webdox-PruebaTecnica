@@ -14,7 +14,11 @@ BACKEND_DIR = Path(__file__).resolve().parents[2]
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=BACKEND_DIR / ".env", extra="ignore")
+    # env_ignore_empty: `REFERENCE_DATE=` o `ANTHROPIC_API_KEY=` vacíos (como en
+    # .env.example) cuentan como no definidos y toman el valor por defecto.
+    model_config = SettingsConfigDict(
+        env_file=BACKEND_DIR / ".env", extra="ignore", env_ignore_empty=True
+    )
 
     # ------------------------------------------------------------------ datos
     data_csv_path: Path = BACKEND_DIR / "data" / "clientes.csv"

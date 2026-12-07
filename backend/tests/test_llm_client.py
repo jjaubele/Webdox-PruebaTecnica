@@ -58,6 +58,14 @@ def test_default_model_is_haiku():
     assert Settings(_env_file=None).llm_model == "claude-haiku-5-5"
 
 
+def test_empty_env_values_fall_back_to_defaults(tmp_path):
+    env = tmp_path / ".env"
+    env.write_text("ANTHROPIC_API_KEY=\nREFERENCE_DATE=\n", encoding="utf-8")
+    settings = Settings(_env_file=env)
+    assert settings.reference_date is None
+    assert settings.anthropic_api_key is None
+
+
 def test_refusal_fallbacks_are_requested_on_supported_models():
     fake, _ = classify([make_response(model="claude-opus-5-5")], llm_model="claude-opus-5-5")
     assert fake.calls[0]["betas"] == [FALLBACK_BETA]
