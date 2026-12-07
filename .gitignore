@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Material original de la prueba (no se publica)
+Instrucciones.pdf
+prueba_tecnica.xlsx
+DataAnalysis.ipynb
+.ipynb_checkpoints/
+
+# Documentos de trabajo (no se publican)
+docs/ENUNCIADO.md
+docs/PLAN.md
