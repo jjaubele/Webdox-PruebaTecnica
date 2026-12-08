@@ -42,13 +42,9 @@ No se evalúan:
 - **Ajuste (20 reuniones):** se usó para encontrar errores y corregir el prompt. Su resultado con el prompt final es optimista.
 - **Prueba (8 reuniones):** se etiquetó antes de escribir el prompt v2. Ver la limitación en la sección 7.
 
-> **Quién etiquetó.** Las etiquetas las puso Claude (Opus 5.5) leyendo cada transcripción completa, sin ver la salida del modelo evaluado. Como el anotador también es un LLM, puede compartir sesgos con el modelo evaluado.
->
-> **Revisión humana parcial.** Una persona revisó los casos más discutibles, y el archivo lo registra en `revisiones_humanas`:
+> **Quién etiquetó.** Las etiquetas las puso Claude (Opus 5.5) leyendo cada transcripción completa, sin ver la salida del modelo evaluado. Después una persona revisó el set (`revisado_por_humano: true`). Los cambios y las confirmaciones de los casos discutibles quedan en `revisiones_humanas`:
 > - **R010:** confirmó `seguimiento_agendado`. Que el cliente pida el «contrato madre» no es un acuerdo de ambas partes.
 > - **R051:** cambió la señal de compra a `false`. Las preguntas de implementación son para informar al comité, y «partir con algo más chico» responde a la falta de presupuesto.
->
-> El resto del set todavía no tiene revisión humana (`revisado_por_humano: false`).
 
 ### Clasificador por reglas
 
@@ -142,7 +138,7 @@ Todos los errores están en reuniones con confianza media, así que la confianza
 
 - **No hay una evaluación totalmente limpia.** El set de prueba ayudó a detectar el problema del v2, así que también influyó en el v3. Para una evaluación independiente se necesitan reuniones nuevas, etiquetadas por una persona.
 - **La plantilla facilita el trabajo.** Casi todas las transcripciones repiten frases fijas, así que ~99 % de exactitud aquí no garantiza lo mismo con conversaciones reales. Las tres reuniones fuera de plantilla (inglés, portugués y la de 4 horas) salen bien, pero son solo tres.
-- **Un solo anotador, que además es un LLM.** No se puede medir el acuerdo entre personas. Una persona revisó solo los casos discutibles (sección 2), no el set completo.
+- **Un solo criterio humano.** Las etiquetas las propuso un LLM y las revisó una sola persona. Por eso no se puede medir el acuerdo entre anotadores: haría falta que una segunda persona etiquetara el set por su cuenta.
 - **Muestra chica.** Con 28 reuniones, la exactitud de un campo puede moverse varios puntos con un solo error. Por eso se reportan intervalos de confianza y no solo porcentajes.
 
 ## Archivos

@@ -2,8 +2,8 @@
   "version": 1,
   "anotacion": {
     "metodo": "Lectura completa de cada transcripción, sin ver la salida del LLM evaluado. Las convenciones de abajo se fijaron antes de comparar.",
-    "anotador": "Claude (claude-opus-5-5) en sesión asistida, pendiente de revisión humana",
-    "revisado_por_humano": false,
+    "anotador": "Claude (claude-opus-5-5) en sesión asistida; revisado por una persona",
+    "revisado_por_humano": true,
     "revisiones_humanas": [
       "R010 siguiente_paso: se confirma seguimiento_agendado (pedir el 'contrato madre' no es un acuerdo de ambas partes).",
       "R051 senal_de_compra: se cambia de true a false."
