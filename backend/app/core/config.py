@@ -50,6 +50,18 @@ class Settings(BaseSettings):
     # reintenta con otro modelo (solo en los modelos que lo admiten; Haiku no).
     llm_refusal_fallbacks: bool = True
 
+    # -------------------------------------------------------------------- API
+    # Orígenes del frontend autorizados (separados por coma en la variable de entorno).
+    cors_origins: str = "http://localhost:3000"
+    # Clasificación en vivo (POST /api/classify): cada llamada cuesta dinero, así que
+    # se limita el tamaño del texto y la cantidad de llamadas por IP.
+    classify_max_chars: int = 20_000
+    classify_requests_per_minute: int = 5
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
+
 
 @lru_cache
 def get_settings() -> Settings:
