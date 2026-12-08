@@ -161,15 +161,15 @@ DETONANTE_TIERS: list[dict[str, list[str]]] = [
     {"auditoria_regulacion": ["auditoria nos pide trazabilidad", "regulador nos hizo"]},
 ]
 
+# No incluye «¿hay alguna forma de partir con algo más chico?» (responde a falta de
+# presupuesto) ni las preguntas que el cliente anota «para el comité»: por
+# revisión humana, no son señal de compra.
 SENAL_DE_COMPRA = [
     "que necesitarian de nosotros para partir",
     "cuanto se demora la implementacion",
     "contrato madre",
-    "partir con algo mas chico",
     "lo firmamos",
     "aprobo partir",
-    "migracion de lo historico",
-    "cuantos usuarios incluye",
 ]
 
 ROLE_KEYWORDS: list[tuple[str, list[str]]] = [

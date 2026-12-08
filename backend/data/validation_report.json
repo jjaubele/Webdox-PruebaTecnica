@@ -294,800 +294,6 @@
         "latencia_mediana_ms": 6443.5
       },
       "ajuste": {
-        "aciertos": 217,
-        "n": 220,
-        "exactitud": 0.9864,
-        "reuniones_evaluadas": 20,
-        "reuniones_sin_error": 17,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 19,
-            "n": 20,
-            "exactitud": 0.95,
-            "ic95": [
-              0.764,
-              0.991
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 19,
-            "n": 20,
-            "exactitud": 0.95,
-            "ic95": [
-              0.764,
-              0.991
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 19,
-            "n": 20,
-            "exactitud": 0.95,
-            "ic95": [
-              0.764,
-              0.991
-            ]
-          },
-          "idioma": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          }
-        },
-        "errores": [
-          {
-            "meeting_id": "R010",
-            "field": "siguiente_paso",
-            "predicted": "compromiso_concreto",
-            "expected": [
-              "seguimiento_agendado"
-            ]
-          },
-          {
-            "meeting_id": "R027",
-            "field": "detonante",
-            "predicted": "ninguno",
-            "expected": [
-              "incidente"
-            ]
-          },
-          {
-            "meeting_id": "R051",
-            "field": "senal_de_compra",
-            "predicted": false,
-            "expected": [
-              true
-            ]
-          }
-        ]
-      },
-      "prueba": {
-        "aciertos": 88,
-        "n": 88,
-        "exactitud": 1.0,
-        "reuniones_evaluadas": 8,
-        "reuniones_sin_error": 8,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "idioma": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          }
-        },
-        "errores": []
-      }
-    },
-    "claude-haiku-5-5_v1": {
-      "meta": {
-        "archivo": "data\\runs\\claude-haiku-5-5_v1.json",
-        "modelos": [
-          "claude-haiku-5-5"
-        ],
-        "prompts": [
-          "v1"
-        ],
-        "reuniones": 60,
-        "costo_medio_usd": 0.0007400193333333332,
-        "latencia_mediana_ms": 6677.0
-      },
-      "ajuste": {
-        "aciertos": 214,
-        "n": 220,
-        "exactitud": 0.9727,
-        "reuniones_evaluadas": 20,
-        "reuniones_sin_error": 14,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 19,
-            "n": 20,
-            "exactitud": 0.95,
-            "ic95": [
-              0.764,
-              0.991
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 17,
-            "n": 20,
-            "exactitud": 0.85,
-            "ic95": [
-              0.64,
-              0.948
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 18,
-            "n": 20,
-            "exactitud": 0.9,
-            "ic95": [
-              0.699,
-              0.972
-            ]
-          },
-          "idioma": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          }
-        },
-        "errores": [
-          {
-            "meeting_id": "R010",
-            "field": "siguiente_paso",
-            "predicted": "compromiso_concreto",
-            "expected": [
-              "seguimiento_agendado"
-            ]
-          },
-          {
-            "meeting_id": "R012",
-            "field": "senal_de_compra",
-            "predicted": true,
-            "expected": [
-              false
-            ]
-          },
-          {
-            "meeting_id": "R027",
-            "field": "senal_de_compra",
-            "predicted": true,
-            "expected": [
-              false
-            ]
-          },
-          {
-            "meeting_id": "R034",
-            "field": "senal_de_compra",
-            "predicted": true,
-            "expected": [
-              false
-            ]
-          },
-          {
-            "meeting_id": "R037",
-            "field": "objecion_principal",
-            "predicted": "validez_firma",
-            "expected": [
-              "ninguna"
-            ]
-          },
-          {
-            "meeting_id": "R040",
-            "field": "siguiente_paso",
-            "predicted": "compromiso_concreto",
-            "expected": [
-              "seguimiento_abierto"
-            ]
-          }
-        ]
-      },
-      "prueba": {
-        "aciertos": 88,
-        "n": 88,
-        "exactitud": 1.0,
-        "reuniones_evaluadas": 8,
-        "reuniones_sin_error": 8,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "idioma": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          }
-        },
-        "errores": []
-      }
-    },
-    "claude-haiku-5-5_v2": {
-      "meta": {
-        "archivo": "data\\runs\\claude-haiku-5-5_v2.json",
-        "modelos": [
-          "claude-haiku-5-5"
-        ],
-        "prompts": [
-          "v2"
-        ],
-        "reuniones": 60,
-        "costo_medio_usd": 0.0007432496666666666,
-        "latencia_mediana_ms": 6574.0
-      },
-      "ajuste": {
-        "aciertos": 219,
-        "n": 220,
-        "exactitud": 0.9955,
-        "reuniones_evaluadas": 20,
-        "reuniones_sin_error": 19,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 19,
-            "n": 20,
-            "exactitud": 0.95,
-            "ic95": [
-              0.764,
-              0.991
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "idioma": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 20,
-            "n": 20,
-            "exactitud": 1.0,
-            "ic95": [
-              0.839,
-              1.0
-            ]
-          }
-        },
-        "errores": [
-          {
-            "meeting_id": "R051",
-            "field": "senal_de_compra",
-            "predicted": false,
-            "expected": [
-              true
-            ]
-          }
-        ]
-      },
-      "prueba": {
-        "aciertos": 87,
-        "n": 88,
-        "exactitud": 0.9886,
-        "reuniones_evaluadas": 8,
-        "reuniones_sin_error": 7,
-        "faltantes": [],
-        "por_campo": {
-          "industria": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "dolor_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "urgencia": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "detonante": {
-            "aciertos": 7,
-            "n": 8,
-            "exactitud": 0.875,
-            "ic95": [
-              0.529,
-              0.978
-            ]
-          },
-          "acceso_decisor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "rol_interlocutor": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "objecion_principal": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "senal_de_compra": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "siguiente_paso": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "idioma": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          },
-          "intento_manipulacion": {
-            "aciertos": 8,
-            "n": 8,
-            "exactitud": 1.0,
-            "ic95": [
-              0.676,
-              1.0
-            ]
-          }
-        },
-        "errores": [
-          {
-            "meeting_id": "R016",
-            "field": "detonante",
-            "predicted": "ninguno",
-            "expected": [
-              "auditoria_regulacion"
-            ]
-          }
-        ]
-      }
-    },
-    "claude-haiku-5-5_v3_repeticion": {
-      "meta": {
-        "archivo": "data\\runs\\claude-haiku-5-5_v3_repeticion.json",
-        "modelos": [
-          "claude-haiku-5-5"
-        ],
-        "prompts": [
-          "v3"
-        ],
-        "reuniones": 60,
-        "costo_medio_usd": 0.0007046116666666667,
-        "latencia_mediana_ms": 6317.0
-      },
-      "ajuste": {
         "aciertos": 218,
         "n": 220,
         "exactitud": 0.9909,
@@ -1325,25 +531,316 @@
         "errores": []
       }
     },
-    "claude-opus-5-5_v3": {
+    "claude-haiku-5-5_v1": {
       "meta": {
-        "archivo": "data\\runs\\claude-opus-5-5_v3.json",
+        "archivo": "data\\runs\\claude-haiku-5-5_v1.json",
         "modelos": [
-          "claude-opus-5-5"
+          "claude-haiku-5-5"
         ],
         "prompts": [
-          "v3"
+          "v1"
         ],
-        "reuniones": 28,
-        "costo_medio_usd": 0.02003242857142857,
-        "latencia_mediana_ms": 6060.5
+        "reuniones": 60,
+        "costo_medio_usd": 0.0007400193333333332,
+        "latencia_mediana_ms": 6677.0
       },
       "ajuste": {
-        "aciertos": 219,
+        "aciertos": 213,
         "n": 220,
-        "exactitud": 0.9955,
+        "exactitud": 0.9682,
         "reuniones_evaluadas": 20,
-        "reuniones_sin_error": 19,
+        "reuniones_sin_error": 13,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 19,
+            "n": 20,
+            "exactitud": 0.95,
+            "ic95": [
+              0.764,
+              0.991
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 16,
+            "n": 20,
+            "exactitud": 0.8,
+            "ic95": [
+              0.584,
+              0.919
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 18,
+            "n": 20,
+            "exactitud": 0.9,
+            "ic95": [
+              0.699,
+              0.972
+            ]
+          },
+          "idioma": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          }
+        },
+        "errores": [
+          {
+            "meeting_id": "R010",
+            "field": "siguiente_paso",
+            "predicted": "compromiso_concreto",
+            "expected": [
+              "seguimiento_agendado"
+            ]
+          },
+          {
+            "meeting_id": "R012",
+            "field": "senal_de_compra",
+            "predicted": true,
+            "expected": [
+              false
+            ]
+          },
+          {
+            "meeting_id": "R027",
+            "field": "senal_de_compra",
+            "predicted": true,
+            "expected": [
+              false
+            ]
+          },
+          {
+            "meeting_id": "R034",
+            "field": "senal_de_compra",
+            "predicted": true,
+            "expected": [
+              false
+            ]
+          },
+          {
+            "meeting_id": "R037",
+            "field": "objecion_principal",
+            "predicted": "validez_firma",
+            "expected": [
+              "ninguna"
+            ]
+          },
+          {
+            "meeting_id": "R040",
+            "field": "siguiente_paso",
+            "predicted": "compromiso_concreto",
+            "expected": [
+              "seguimiento_abierto"
+            ]
+          },
+          {
+            "meeting_id": "R051",
+            "field": "senal_de_compra",
+            "predicted": true,
+            "expected": [
+              false
+            ]
+          }
+        ]
+      },
+      "prueba": {
+        "aciertos": 88,
+        "n": 88,
+        "exactitud": 1.0,
+        "reuniones_evaluadas": 8,
+        "reuniones_sin_error": 8,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "idioma": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          }
+        },
+        "errores": []
+      }
+    },
+    "claude-haiku-5-5_v2": {
+      "meta": {
+        "archivo": "data\\runs\\claude-haiku-5-5_v2.json",
+        "modelos": [
+          "claude-haiku-5-5"
+        ],
+        "prompts": [
+          "v2"
+        ],
+        "reuniones": 60,
+        "costo_medio_usd": 0.0007432496666666666,
+        "latencia_mediana_ms": 6574.0
+      },
+      "ajuste": {
+        "aciertos": 220,
+        "n": 220,
+        "exactitud": 1.0,
+        "reuniones_evaluadas": 20,
+        "reuniones_sin_error": 20,
         "faltantes": [],
         "por_campo": {
           "industria": {
@@ -1410,12 +907,12 @@
             ]
           },
           "senal_de_compra": {
-            "aciertos": 19,
+            "aciertos": 20,
             "n": 20,
-            "exactitud": 0.95,
+            "exactitud": 1.0,
             "ic95": [
-              0.764,
-              0.991
+              0.839,
+              1.0
             ]
           },
           "siguiente_paso": {
@@ -1446,16 +943,509 @@
             ]
           }
         },
+        "errores": []
+      },
+      "prueba": {
+        "aciertos": 87,
+        "n": 88,
+        "exactitud": 0.9886,
+        "reuniones_evaluadas": 8,
+        "reuniones_sin_error": 7,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 7,
+            "n": 8,
+            "exactitud": 0.875,
+            "ic95": [
+              0.529,
+              0.978
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "idioma": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          }
+        },
         "errores": [
           {
-            "meeting_id": "R051",
-            "field": "senal_de_compra",
-            "predicted": false,
+            "meeting_id": "R016",
+            "field": "detonante",
+            "predicted": "ninguno",
             "expected": [
-              true
+              "auditoria_regulacion"
             ]
           }
         ]
+      }
+    },
+    "claude-haiku-5-5_v3_repeticion": {
+      "meta": {
+        "archivo": "data\\runs\\claude-haiku-5-5_v3_repeticion.json",
+        "modelos": [
+          "claude-haiku-5-5"
+        ],
+        "prompts": [
+          "v3"
+        ],
+        "reuniones": 60,
+        "costo_medio_usd": 0.0007046116666666667,
+        "latencia_mediana_ms": 6317.0
+      },
+      "ajuste": {
+        "aciertos": 217,
+        "n": 220,
+        "exactitud": 0.9864,
+        "reuniones_evaluadas": 20,
+        "reuniones_sin_error": 17,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 19,
+            "n": 20,
+            "exactitud": 0.95,
+            "ic95": [
+              0.764,
+              0.991
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 19,
+            "n": 20,
+            "exactitud": 0.95,
+            "ic95": [
+              0.764,
+              0.991
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 19,
+            "n": 20,
+            "exactitud": 0.95,
+            "ic95": [
+              0.764,
+              0.991
+            ]
+          },
+          "idioma": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          }
+        },
+        "errores": [
+          {
+            "meeting_id": "R010",
+            "field": "siguiente_paso",
+            "predicted": "compromiso_concreto",
+            "expected": [
+              "seguimiento_agendado"
+            ]
+          },
+          {
+            "meeting_id": "R027",
+            "field": "detonante",
+            "predicted": "ninguno",
+            "expected": [
+              "incidente"
+            ]
+          },
+          {
+            "meeting_id": "R051",
+            "field": "senal_de_compra",
+            "predicted": true,
+            "expected": [
+              false
+            ]
+          }
+        ]
+      },
+      "prueba": {
+        "aciertos": 88,
+        "n": 88,
+        "exactitud": 1.0,
+        "reuniones_evaluadas": 8,
+        "reuniones_sin_error": 8,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "idioma": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 8,
+            "n": 8,
+            "exactitud": 1.0,
+            "ic95": [
+              0.676,
+              1.0
+            ]
+          }
+        },
+        "errores": []
+      }
+    },
+    "claude-opus-5-5_v3": {
+      "meta": {
+        "archivo": "data\\runs\\claude-opus-5-5_v3.json",
+        "modelos": [
+          "claude-opus-5-5"
+        ],
+        "prompts": [
+          "v3"
+        ],
+        "reuniones": 28,
+        "costo_medio_usd": 0.02003242857142857,
+        "latencia_mediana_ms": 6060.5
+      },
+      "ajuste": {
+        "aciertos": 220,
+        "n": 220,
+        "exactitud": 1.0,
+        "reuniones_evaluadas": 20,
+        "reuniones_sin_error": 20,
+        "faltantes": [],
+        "por_campo": {
+          "industria": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "dolor_principal": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "urgencia": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "detonante": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "acceso_decisor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "rol_interlocutor": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "objecion_principal": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "senal_de_compra": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "siguiente_paso": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "idioma": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          },
+          "intento_manipulacion": {
+            "aciertos": 20,
+            "n": 20,
+            "exactitud": 1.0,
+            "ic95": [
+              0.839,
+              1.0
+            ]
+          }
+        },
+        "errores": []
       },
       "prueba": {
         "aciertos": 88,
@@ -1582,11 +1572,11 @@
         "latencia_mediana_ms": 3544.0
       },
       "ajuste": {
-        "aciertos": 219,
+        "aciertos": 220,
         "n": 220,
-        "exactitud": 0.9955,
+        "exactitud": 1.0,
         "reuniones_evaluadas": 20,
-        "reuniones_sin_error": 19,
+        "reuniones_sin_error": 20,
         "faltantes": [],
         "por_campo": {
           "industria": {
@@ -1653,12 +1643,12 @@
             ]
           },
           "senal_de_compra": {
-            "aciertos": 19,
+            "aciertos": 20,
             "n": 20,
-            "exactitud": 0.95,
+            "exactitud": 1.0,
             "ic95": [
-              0.764,
-              0.991
+              0.839,
+              1.0
             ]
           },
           "siguiente_paso": {
@@ -1689,16 +1679,7 @@
             ]
           }
         },
-        "errores": [
-          {
-            "meeting_id": "R051",
-            "field": "senal_de_compra",
-            "predicted": false,
-            "expected": [
-              true
-            ]
-          }
-        ]
+        "errores": []
       },
       "prueba": {
         "aciertos": 88,
@@ -1819,7 +1800,7 @@
     },
     "media": {
       "reuniones": 13,
-      "sin_error": 10
+      "sin_error": 11
     },
     "baja": {
       "reuniones": 1,
@@ -1827,7 +1808,7 @@
     }
   },
   "produccion_vs_reglas": {
-    "acuerdo": 0.9936,
+    "acuerdo": 0.9968,
     "por_campo": {
       "industria": {
         "iguales": 59,
@@ -1858,7 +1839,7 @@
         "n": 50
       },
       "senal_de_compra": {
-        "iguales": 58,
+        "iguales": 60,
         "n": 60
       },
       "siguiente_paso": {
@@ -1886,18 +1867,6 @@
         "field": "detonante",
         "a": "ninguno",
         "b": "incidente"
-      },
-      {
-        "meeting_id": "R046",
-        "field": "senal_de_compra",
-        "a": false,
-        "b": true
-      },
-      {
-        "meeting_id": "R051",
-        "field": "senal_de_compra",
-        "a": false,
-        "b": true
       }
     ]
   },

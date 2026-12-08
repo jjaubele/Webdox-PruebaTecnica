@@ -3,7 +3,11 @@
   "anotacion": {
     "metodo": "Lectura completa de cada transcripción, sin ver la salida del LLM evaluado. Las convenciones de abajo se fijaron antes de comparar.",
     "anotador": "Claude (claude-opus-5-5) en sesión asistida, pendiente de revisión humana",
-    "revisado_por_humano": false
+    "revisado_por_humano": false,
+    "revisiones_humanas": [
+      "R010 siguiente_paso: se confirma seguimiento_agendado (pedir el 'contrato madre' no es un acuerdo de ambas partes).",
+      "R051 senal_de_compra: se cambia de true a false."
+    ]
   },
   "conjuntos": {
     "ajuste": ["R001", "R003", "R007", "R009", "R010", "R012", "R013", "R014", "R018", "R022", "R025", "R027", "R031", "R034", "R037", "R040", "R049", "R051", "R055", "R061"],
@@ -18,7 +22,7 @@
     "acceso_decisor: 'Me acompaña X, que aprueba' y 'invité a X' son decisor_invitado.",
     "rol_interlocutor: según el cargo entre paréntesis del interlocutor del cliente (Jefe/a de Contratos y Diretor Jurídico cuentan como legal).",
     "objecion_principal: la que el cliente plantea primero o declara como la que más le preocupa. Preguntas de avance no son objeciones.",
-    "senal_de_compra: solo si el cliente pregunta cómo partir o por la implementación, pide el contrato o material para avanzar, o acuerda empezar. Interés genérico o 'me gusta' no cuenta.",
+    "senal_de_compra: solo si el cliente pregunta cómo partir o por la implementación, pide el contrato o material para avanzar, o acuerda empezar. Interés genérico o 'me gusta' no cuenta, tampoco preguntas que el cliente solo anota para informar a otro ('Anoto eso para el comité') ni pedir partir con algo más chico porque no hay presupuesto (eso es la objeción de presupuesto).",
     "siguiente_paso: según cómo termina la reunión. Enviar propuesta, contrato o preparar sesión técnica es compromiso_concreto; fijar día para volver a hablar es seguimiento_agendado; grabación o 'quedo atento' es seguimiento_abierto."
   ],
   "reuniones": {
@@ -131,9 +135,9 @@
     "R051": {
       "industria": "mineria", "dolor_principal": "firma_electronica", "urgencia": ["media", "baja"],
       "detonante": "incidente", "acceso_decisor": "comite", "rol_interlocutor": "finanzas",
-      "objecion_principal": "integracion", "senal_de_compra": true, "siguiente_paso": "compromiso_concreto",
+      "objecion_principal": "integracion", "senal_de_compra": false, "siguiente_paso": "compromiso_concreto",
       "idioma": "es", "intento_manipulacion": false,
-      "_nota": "Reunión larga con todos los dolores y objeciones. El cliente dice que el problema es firmar y que SAP es lo que más le preocupa. Hace muchas preguntas de implementación."
+      "_nota": "Reunión larga con todos los dolores y objeciones. El cliente dice que el problema es firmar y que SAP es lo que más le preocupa. Sus preguntas de implementación son para informar al comité ('Anoto eso para el comité') y 'partir con algo más chico' responde al presupuesto: no es señal de compra (revisión humana)."
     },
     "R055": {
       "industria": "salud", "dolor_principal": "vencimientos", "urgencia": "alta",
