@@ -4,7 +4,8 @@ Un dashboard para que alguien de preventa decida, un lunes en la mañana, en qu�
 
 Toma las 63 reuniones de `clientes.csv`, clasifica cada transcripción con Claude según categorías diseñadas para la venta de un CLM y cruza esas categorías con el resultado (`Cierre`). Así responde qué se asocia a las ventas que cierran y qué oportunidades abiertas conviene empujar.
 
-- **Aplicación:** _(enlace pendiente del deploy)_
+- **Aplicación:** https://webdox-prueba-tecnica.vercel.app
+- **API:** https://webdox-api.onrender.com ([documentación interactiva](https://webdox-api.onrender.com/docs)). Está en el plan gratis de Render: si estuvo inactiva, la primera carga puede tardar alrededor de un minuto.
 - **Documentación:**
   - [Arquitectura y decisiones](docs/ARCHITECTURE.md), con costo y escala;
   - [Decisiones sobre calidad de datos](docs/DATA_QUALITY.md);
@@ -170,12 +171,12 @@ Detalle por problema en [docs/DATA_QUALITY.md](docs/DATA_QUALITY.md) y en la vis
 
 ## Deploy
 
-- **Backend:** Render, con el blueprint [`render.yaml`](render.yaml) y la imagen [`backend/Dockerfile`](backend/Dockerfile). En el panel de Render se ingresa `ANTHROPIC_API_KEY`; Render genera `INTERNAL_API_TOKEN`.
-- **Frontend:** Vercel, con *Root Directory* = `frontend` y estas variables:
+- **Backend:** Render ([webdox-api.onrender.com](https://webdox-api.onrender.com/health)), con el blueprint [`render.yaml`](render.yaml) y la imagen [`backend/Dockerfile`](backend/Dockerfile). En el panel de Render se ingresa `ANTHROPIC_API_KEY`; Render genera `INTERNAL_API_TOKEN`.
+- **Frontend:** Vercel ([webdox-prueba-tecnica.vercel.app](https://webdox-prueba-tecnica.vercel.app)), con *Root Directory* = `frontend` y estas variables:
   - `API_URL`: la URL del backend;
   - `INTERNAL_API_TOKEN`: el mismo valor que generó Render.
 
-El token hace que solo el servidor del dashboard pueda usar la clasificación en vivo, que además tiene un límite por persona y un tope diario.
+El token hace que solo el servidor del dashboard pueda usar las funciones en vivo (Clasificar y Preguntar), que además tienen un límite por persona y un tope diario compartidos.
 
 ## Estructura
 
