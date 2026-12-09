@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hmac
 from typing import Annotated, Any
 
 from fastapi import APIRouter, HTTPException, Query, Request
@@ -171,7 +172,18 @@ _ERROR_STATUS: dict[LLMErrorKind, int] = {
 RETRY_AFTER_SECONDS = 30
 
 
+def _authorized(request: Request, settings: Settings) -> bool:
+    """Sin token configurado (desarrollo) se acepta todo; con token, solo quien lo trae."""
+    if settings.internal_api_token is None:
+        return True
+    given = request.headers.get("x-internal-token", "")
+    expected = settings.internal_api_token.get_secret_value()
+    return hmac.compare_digest(given.encode(), expected.encode())
+
+
 def _client_key(request: Request) -> str:
+    # X-Forwarded-For lo pone el servidor de Next.js con la IP del usuario. Solo se
+    # confía en él si la llamada pasó la verificación del token (o en desarrollo).
     forwarded = request.headers.get("x-forwarded-for")
     if forwarded:
         return forwarded.split(",")[0].strip()
@@ -189,6 +201,7 @@ def _classifier(request: Request) -> ClaudeClassifier:
     "/api/classify",
     response_model=ClassifyResponse,
     responses={
+        401: {"model": ErrorBody},
         413: {"model": ErrorBody},
         422: {"model": ErrorBody},
         429: {"model": ErrorBody},
@@ -200,6 +213,12 @@ def _classifier(request: Request) -> ClaudeClassifier:
 )
 async def classify(request: Request, body: ClassifyRequest) -> ClassifyResponse | JSONResponse:
     settings = _settings(request)
+    if not _authorized(request, settings):
+        return error_response(
+            401,
+            "no_autorizado",
+            "La clasificación en vivo solo se puede usar desde el dashboard.",
+        )
     text = body.transcripcion
     if len(text) > settings.classify_max_chars:
         return error_response(
@@ -229,6 +248,16 @@ async def classify(request: Request, body: ClassifyRequest) -> ClassifyResponse 
             f"Intenta de nuevo en {seconds} s.",
             retryable=True,
             retry_after=seconds,
+        )
+
+    daily: RateLimiter = request.app.state.daily_limiter
+    if daily.check("global") is not None:
+        return error_response(
+            429,
+            "limite_diario",
+            f"La demo alcanzó su límite de {daily.max_calls} clasificaciones por día. "
+            "Vuelve a intentarlo mañana; las vistas con el dataset siguen disponibles.",
+            retryable=False,
         )
 
     try:

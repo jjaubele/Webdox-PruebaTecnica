@@ -1809,6 +1809,8 @@
   },
   "produccion_vs_reglas": {
     "acuerdo": 0.9968,
+    "iguales": 624,
+    "n": 626,
     "por_campo": {
       "industria": {
         "iguales": 59,
@@ -1873,6 +1875,8 @@
   "pares": {
     "produccion|claude-haiku-5-5_v3_repeticion": {
       "acuerdo": 0.9985,
+      "iguales": 659,
+      "n": 660,
       "desacuerdos": [
         {
           "meeting_id": "R051",

@@ -39,12 +39,13 @@ def create_app(
     app.state.repository = repository or Repository(settings)
     app.state.classifier = classifier
     app.state.rate_limiter = RateLimiter(settings.classify_requests_per_minute)
+    app.state.daily_limiter = RateLimiter(settings.classify_daily_limit, period_seconds=86_400)
 
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origin_list,
         allow_methods=["GET", "POST"],
-        allow_headers=["Content-Type"],
+        allow_headers=["Content-Type", "X-Internal-Token"],
     )
 
     # Todas las respuestas de error usan el mismo formato: {error, mensaje, reintentable}.

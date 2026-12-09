@@ -44,6 +44,15 @@ function wilson(k: number, n: number): [number, number] {
   return [Math.max(0, center - half), Math.min(1, center + half)];
 }
 
+/** Usa los conteos exactos si el reporte los trae; el porcentaje guardado viene redondeado. */
+function ratioOf(a: { acuerdo: number; iguales?: number; n?: number }): number {
+  return a.iguales != null && a.n ? a.iguales / a.n : a.acuerdo;
+}
+
+function counts(a: { iguales?: number; n?: number }): string {
+  return a.iguales != null && a.n ? `${a.iguales}/${a.n} etiquetas ` : "Etiquetas ";
+}
+
 function sourceName(key: string, s: SourceScore): string {
   if (key === "reglas") return "Reglas por frases clave";
   const model = s.meta.modelos?.map((m) => MODEL_NAMES[m] ?? m).join(", ") ?? key;
@@ -89,31 +98,32 @@ async function Validation() {
           <StatTile
             label={`Exactitud · set de prueba (${nPrueba} reuniones)`}
             value={pct1(prod.prueba.exactitud)}
-            detail={`${prod.prueba.aciertos}/${prod.prueba.n} campos · no se usó para ajustar el prompt`}
+            detail={`${prod.prueba.aciertos}/${prod.prueba.n} etiquetas · no se usó para ajustar el prompt`}
           />
           <StatTile
             label={`Exactitud · set de ajuste (${nAjuste} reuniones)`}
             value={pct1(prod.ajuste.exactitud)}
-            detail={`${prod.ajuste.aciertos}/${prod.ajuste.n} campos · optimista: se usó para ajustar`}
+            detail={`${prod.ajuste.aciertos}/${prod.ajuste.n} etiquetas · optimista: se usó para ajustar`}
           />
           {stability && (
             <StatTile
               label="Estabilidad entre corridas"
-              value={pct1(stability[1].acuerdo)}
-              detail="Mismos campos al clasificar dos veces las 60 reuniones"
+              value={pct1(ratioOf(stability[1]))}
+              detail={`${counts(stability[1])}iguales al clasificar dos veces las 60 reuniones`}
             />
           )}
           <StatTile
             label="Acuerdo con las reglas"
-            value={pct1(r.produccion_vs_reglas.acuerdo)}
-            detail="Un segundo anotador independiente, sobre todo el dataset"
+            value={pct1(ratioOf(r.produccion_vs_reglas))}
+            detail={`${counts(r.produccion_vs_reglas)}iguales con un segundo anotador independiente, en todo el dataset`}
           />
         </div>
       )}
 
       <Notice title="Cómo leer estas cifras">
         <p>
-          Las {nAjuste + nPrueba} reuniones del set etiquetado las revisó una persona. Las{" "}
+          Las {nAjuste + nPrueba} reuniones del set las etiquetó Claude Opus leyendo cada
+          transcripción, sin ver la salida del modelo evaluado, y después las revisó una persona. Las{" "}
           {nAjuste} del set de ajuste se usaron para corregir el prompt, así que su exactitud es
           optimista; las {nPrueba} de prueba se dejaron aparte, pero son pocas: un 100 % en 8
           reuniones es compatible con una exactitud real bastante menor. Por eso se suma el

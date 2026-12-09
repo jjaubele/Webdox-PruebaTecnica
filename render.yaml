@@ -1,0 +1,23 @@
+# Blueprint de Render para el backend (New → Blueprint → este repositorio).
+# El frontend va en Vercel con Root Directory = frontend.
+services:
+  - type: web
+    name: webdox-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false # se ingresa a mano en el panel de Render
+      - key: INTERNAL_API_TOKEN
+        generateValue: true # copiar este valor a INTERNAL_API_TOKEN en Vercel
+      - key: LLM_MODEL
+        value: claude-haiku-5-5
+      - key: CLASSIFY_REQUESTS_PER_MINUTE
+        value: "5"
+      - key: CLASSIFY_DAILY_LIMIT
+        value: "300"
+      - key: REFERENCE_DATE
+        value: "2026-12-06" # fija el reporte de calidad (fechas futuras) al día en que se generó

@@ -147,5 +147,5 @@ Todos los errores están en reuniones con confianza media, así que la confianza
 |---|---|
 | [`backend/data/gold_labels.json`](../backend/data/gold_labels.json) | Etiquetas, convenciones y conjuntos de ajuste y prueba |
 | [`backend/data/runs/`](../backend/data/runs/) | Corridas de comparación: Haiku v1, v2 y v3 repetida; Sonnet y Opus v3 |
-| [`backend/data/validation_report.json`](../backend/data/validation_report.json) | Reporte completo, generado con `python -m scripts.validate --json` |
+| [`backend/data/validation_report.json`](../backend/data/validation_report.json) | Reporte completo, generado con `python -m scripts.validate --json --pair produccion,claude-haiku-5-5_v3_repeticion` |
 | [`backend/app/validation/`](../backend/app/validation/) | Reglas, carga del set etiquetado y cálculo de acuerdo |

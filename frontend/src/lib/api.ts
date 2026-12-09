@@ -13,7 +13,9 @@ import type {
   ValidationReport,
 } from "./types";
 
-const DEFAULT_TIMEOUT_MS = 10_000;
+// Holgado a propósito: en el plan gratis de Render el backend se duerme y el primer
+// request puede tardar ~50 s. Mientras, la página muestra su estado de carga.
+const DEFAULT_TIMEOUT_MS = 60_000;
 
 function baseUrl(): string {
   return (process.env.API_URL ?? "http://localhost:8000").replace(/\/+$/, "");
@@ -90,6 +92,8 @@ export const api = {
       headers: {
         "Content-Type": "application/json",
         ...(clientIp ? { "X-Forwarded-For": clientIp } : {}),
+        // Secreto compartido con el backend: solo este servidor puede clasificar en vivo.
+        ...(process.env.INTERNAL_API_TOKEN ? { "X-Internal-Token": process.env.INTERNAL_API_TOKEN } : {}),
       },
       body: JSON.stringify({ transcripcion }),
       // El backend reintenta errores transitorios del LLM: se le da margen.

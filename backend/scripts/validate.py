@@ -201,6 +201,8 @@ def main() -> int:
             print(f"  ≠ {d.meeting_id} {d.field}: LLM={d.a} reglas={d.b}")
         report["produccion_vs_reglas"] = {
             "acuerdo": round(pair.agreement, 4),
+            "iguales": sum(f.hits for f in pair.fields),
+            "n": sum(f.n for f in pair.fields),
             "por_campo": {f.field: {"iguales": f.hits, "n": f.n} for f in pair.fields},
             "desacuerdos": [asdict(d) for d in pair.disagreements],
         }
@@ -218,6 +220,8 @@ def main() -> int:
                 print(f"  {f.field:22} {f.hits}/{f.n}")
         report["pares"][f"{a}|{b}"] = {
             "acuerdo": round(pair.agreement, 4),
+            "iguales": sum(f.hits for f in pair.fields),
+            "n": sum(f.n for f in pair.fields),
             "desacuerdos": [asdict(d) for d in pair.disagreements],
         }
 

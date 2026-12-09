@@ -20,6 +20,7 @@ Abre <http://localhost:3000>.
 | Variable  | Para qué sirve                                                                                     | Valor por defecto       |
 | --------- | -------------------------------------------------------------------------------------------------- | ----------------------- |
 | `API_URL` | URL del backend. Solo la usa el servidor de Next.js; el navegador nunca habla directo con la API. | `http://localhost:8000` |
+| `INTERNAL_API_TOKEN` | Secreto compartido con el backend. Con él, solo este servidor puede usar la clasificación en vivo. En local puede quedar vacío. | vacío |
 
 ## Scripts
 

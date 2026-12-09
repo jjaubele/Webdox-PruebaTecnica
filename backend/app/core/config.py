@@ -57,6 +57,12 @@ class Settings(BaseSettings):
     # se limita el tamaño del texto y la cantidad de llamadas por IP.
     classify_max_chars: int = 20_000
     classify_requests_per_minute: int = 5
+    # Tope global por día: acota el gasto de una demo pública aunque falle todo lo demás.
+    classify_daily_limit: int = 300
+    # Secreto compartido con el servidor de Next.js. Si está definido, /api/classify
+    # exige la cabecera X-Internal-Token y recién entonces confía en X-Forwarded-For
+    # (sin él, cualquiera podría falsear la IP y saltarse el límite por minuto).
+    internal_api_token: SecretStr | None = None
 
     @property
     def cors_origin_list(self) -> list[str]:

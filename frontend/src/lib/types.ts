@@ -287,10 +287,12 @@ export interface ValidationReport {
   calibracion_confianza: Record<string, { reuniones: number; sin_error: number }>;
   produccion_vs_reglas: {
     acuerdo: number;
+    iguales?: number;
+    n?: number;
     por_campo: Record<string, { iguales: number; n: number }>;
     desacuerdos: Disagreement[];
   };
-  pares: Record<string, { acuerdo: number; desacuerdos: Disagreement[] }>;
+  pares: Record<string, { acuerdo: number; iguales?: number; n?: number; desacuerdos: Disagreement[] }>;
 }
 
 export interface ClassifyResponse {
