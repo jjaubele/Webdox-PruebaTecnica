@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frontend: dashboard de reuniones comerciales
 
-## Getting Started
+Dashboard en Next.js (App Router) que muestra la clasificación de las reuniones y su relación con el cierre. Todos los datos vienen de la API de FastAPI en [`../backend`](../backend). El frontend no calcula métricas por su cuenta: solo las presenta.
 
-First, run the development server:
+## Requisitos
+
+- Node.js 20 o superior.
+- El backend corriendo (por defecto en `http://localhost:8000`).
+
+## Puesta en marcha
 
 ```bash
+npm install
+cp .env.example .env.local   # ajusta API_URL si el backend no está en localhost:8000
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre <http://localhost:3000>.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Variable  | Para qué sirve                                                                                     | Valor por defecto       |
+| --------- | -------------------------------------------------------------------------------------------------- | ----------------------- |
+| `API_URL` | URL del backend. Solo la usa el servidor de Next.js; el navegador nunca habla directo con la API. | `http://localhost:8000` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+| Comando         | Qué hace                         |
+| --------------- | -------------------------------- |
+| `npm run dev`   | Servidor de desarrollo.          |
+| `npm run build` | Build de producción.             |
+| `npm start`     | Sirve el build de producción.    |
+| `npm run lint`  | ESLint.                          |
 
-To learn more about Next.js, take a look at the following resources:
+## Vistas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Resumen** (`/`): la conversión general con su intervalo de confianza, la cobertura de los datos, las advertencias por muestra chica, los hallazgos y un adelanto de la agenda.
+- **Qué mueve la venta** (`/que-mueve-la-venta`): la tasa de cierre por categoría.
+  - Cada barra trae el intervalo de Wilson, una línea de referencia en la conversión general y una etiqueta de evidencia.
+  - Incluye el mapa de calor urgencia × acceso al decisor y el índice de Momentum.
+- **Agenda del lunes** (`/agenda`): las oportunidades abiertas, priorizadas, con las razones y las acciones sugeridas.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Decisiones de diseño
 
-## Deploy on Vercel
+- **Filtros en la URL:** una vista filtrada se puede compartir, el botón «atrás» funciona y los filtros se conservan al cambiar de sección.
+- **Datos desde el servidor:** las páginas son Server Components que consultan la API (ver [`src/lib/api.ts`](src/lib/api.ts)). Si el backend está caído, lento o devuelve un error, la página muestra un aviso explicativo en vez de romperse.
+- **Gráficos propios en HTML/CSS:** no se usa una librería de gráficos.
+  - Hay una sola serie y un solo eje.
+  - Cada gráfico tiene tooltip, se puede recorrer con el teclado y tiene una vista de tabla.
+  - La evidencia estadística se muestra con ícono y texto, no solo con color.
+- **Honestidad estadística en la interfaz:**
+  - Cada tasa va acompañada de su intervalo y de su n.
+  - Los grupos con menos de 5 reuniones se marcan como insuficientes.
+  - Los hallazgos que no resisten la corrección por comparaciones múltiples se presentan como indicios, no como conclusiones.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Estructura
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+  app/                  rutas (una carpeta por vista), layout y error.tsx
+  components/           barra de filtros, navegación, piezas de UI
+  components/charts/    barras de conversión, mapa de calor, alternador gráfico/tabla
+  lib/                  cliente de la API, tipos, filtros y formato
+```
