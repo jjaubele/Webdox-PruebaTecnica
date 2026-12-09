@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Tokens del dashboard (paleta de referencia del skill dataviz, modo claro). */
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-ink: #191919;
+  --color-ink-2: #666666;
+  --color-plane: #f9f9f9;
+  --color-surface: #ffffff;
+  --color-grid: #e7e7e7;
+  --color-axis: #c2c2c2;
+  --color-hairline: rgba(11, 11, 11, 0.1);
+
+  /* Serie única y rampa secuencial azul (100 → 700). */
+  --color-series: #257de0;
+  --color-series-soft: #9dc8f7;
+  --color-blue-100: #cce3fd;
+  --color-blue-150: #b6d5f8;
+  --color-blue-200: #9dc8f7;
+  --color-blue-250: #84b9f3;
+  --color-blue-300: #6aabf1;
+  --color-blue-350: #519ced;
+  --color-blue-400: #338ced;
+  --color-blue-450: #257de0;
+  --color-blue-500: #2370cd;
+  --color-blue-550: #1b64be;
+  --color-blue-600: #1757ac;
+  --color-blue-650: #0f4a96;
+  --color-blue-700: #0e3d7e;
+
+  /* Estados: siempre con ícono y texto, nunca solo color. */
+  --color-good: #0aac23;
+  --color-good-text: #006c10;
+  --color-warning: #fbb315;
+  --color-serious: #f18a59;
+  --color-critical: #dc3c3d;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-plane);
+  color: var(--color-ink);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
