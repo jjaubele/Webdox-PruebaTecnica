@@ -64,6 +64,13 @@ class Settings(BaseSettings):
     # (sin él, cualquiera podría falsear la IP y saltarse el límite por minuto).
     internal_api_token: SecretStr | None = None
 
+    # ------------------------------------------------------------- asistente
+    # «Pregúntale a los datos». Vacío = el mismo modelo de la clasificación.
+    assistant_model: str | None = None
+    # Máximo de llamadas al modelo por pregunta (cada una puede pedir varias herramientas).
+    assistant_max_steps: int = 6
+    assistant_max_question_chars: int = 500
+
     @property
     def cors_origin_list(self) -> list[str]:
         return [o.strip() for o in self.cors_origins.split(",") if o.strip()]

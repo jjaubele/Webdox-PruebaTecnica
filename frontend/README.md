@@ -20,7 +20,7 @@ Abre <http://localhost:3000>.
 | Variable  | Para qué sirve                                                                                     | Valor por defecto       |
 | --------- | -------------------------------------------------------------------------------------------------- | ----------------------- |
 | `API_URL` | URL del backend. Solo la usa el servidor de Next.js; el navegador nunca habla directo con la API. | `http://localhost:8000` |
-| `INTERNAL_API_TOKEN` | Secreto compartido con el backend. Con él, solo este servidor puede usar la clasificación en vivo. En local puede quedar vacío. | vacío |
+| `INTERNAL_API_TOKEN` | Secreto compartido con el backend. Con él, solo este servidor puede usar las funciones en vivo (clasificar y preguntar). En local puede quedar vacío. | vacío |
 
 ## Scripts
 
@@ -43,6 +43,7 @@ Abre <http://localhost:3000>.
   - las categorías y la cita que respalda cada una;
   - la transcripción con esas citas resaltadas;
   - los problemas de datos de la fila.
+- **Pregúntale a los datos** (`/preguntar`): un chat sobre los datos. Una server action envía la pregunta y el historial reciente a `POST /api/ask`. Bajo cada respuesta se ve qué herramientas consultó el modelo, con su entrada, y los IDs de reunión enlazan al Explorador.
 - **Clasificar reunión** (`/clasificar`): pegas una transcripción y una server action la envía a `POST /api/classify`. El navegador no conoce la URL del backend, y la acción reenvía la IP del usuario para que el límite por minuto sea por persona.
 - **Calidad de datos** (`/calidad`): el embudo de filas a base del análisis y cada problema detectado con su decisión.
 - **Validación del LLM** (`/validacion`): incluye:

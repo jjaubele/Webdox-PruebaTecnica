@@ -3,6 +3,8 @@
 
 import type {
   AgendaItem,
+  AskResponse,
+  AskTurn,
   Categories,
   ClassifyResponse,
   DataQualityReport,
@@ -89,17 +91,30 @@ export const api = {
   classify: (transcripcion: string, clientIp: string | null) =>
     request<ClassifyResponse>("/api/classify", {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        ...(clientIp ? { "X-Forwarded-For": clientIp } : {}),
-        // Secreto compartido con el backend: solo este servidor puede clasificar en vivo.
-        ...(process.env.INTERNAL_API_TOKEN ? { "X-Internal-Token": process.env.INTERNAL_API_TOKEN } : {}),
-      },
+      headers: liveCallHeaders(clientIp),
       body: JSON.stringify({ transcripcion }),
       // El backend reintenta errores transitorios del LLM: se le da margen.
       timeoutMs: 120_000,
     }),
+  ask: (pregunta: string, historial: AskTurn[], clientIp: string | null) =>
+    request<AskResponse>("/api/ask", {
+      method: "POST",
+      headers: liveCallHeaders(clientIp),
+      body: JSON.stringify({ pregunta, historial }),
+      // Varias llamadas al modelo en secuencia (una por ronda de herramientas).
+      timeoutMs: 120_000,
+    }),
 };
+
+/** Cabeceras de los endpoints que llaman al LLM. */
+function liveCallHeaders(clientIp: string | null): Record<string, string> {
+  return {
+    "Content-Type": "application/json",
+    ...(clientIp ? { "X-Forwarded-For": clientIp } : {}),
+    // Secreto compartido con el backend: solo este servidor puede usar las funciones en vivo.
+    ...(process.env.INTERNAL_API_TOKEN ? { "X-Internal-Token": process.env.INTERNAL_API_TOKEN } : {}),
+  };
+}
 
 export type Loaded<T> = { ok: true; data: T } | { ok: false; error: ApiError };
 

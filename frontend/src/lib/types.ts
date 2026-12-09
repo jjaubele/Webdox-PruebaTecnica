@@ -303,3 +303,26 @@ export interface ClassifyResponse {
   costo_estimado_usd: number | null;
   avisos: string[];
 }
+
+// ------------------------------------------------------- pregúntale a los datos
+
+export interface AskTurn {
+  pregunta: string;
+  respuesta: string;
+}
+
+export interface AskStep {
+  herramienta: string;
+  entrada: Record<string, unknown>;
+  error: boolean;
+  resultado: string;
+}
+
+export interface AskResponse {
+  respuesta: string;
+  pasos: AskStep[];
+  modelo: string;
+  latencia_ms: number;
+  llamadas_al_modelo: number;
+  costo_estimado_usd: number | null;
+}

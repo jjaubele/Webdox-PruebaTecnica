@@ -27,6 +27,7 @@ def create_app(
     settings: Settings | None = None,
     repository: Repository | None = None,
     classifier: Any | None = None,
+    assistant: Any | None = None,
 ) -> FastAPI:
     """Arma la aplicación. Los tests inyectan datos y un clasificador falso."""
     settings = settings or get_settings()
@@ -38,6 +39,7 @@ def create_app(
     app.state.settings = settings
     app.state.repository = repository or Repository(settings)
     app.state.classifier = classifier
+    app.state.assistant = assistant
     app.state.rate_limiter = RateLimiter(settings.classify_requests_per_minute)
     app.state.daily_limiter = RateLimiter(settings.classify_daily_limit, period_seconds=86_400)
 

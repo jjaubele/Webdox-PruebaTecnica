@@ -14,6 +14,9 @@ from app.analytics.momentum import LEVEL_LABELS, MAX_SCORE, POINTS, momentum
 from app.api.filters import MeetingFilters, MeetingListParams
 from app.api.ratelimit import RateLimiter
 from app.api.schemas import (
+    AskRequest,
+    AskResponse,
+    AskStep,
     ClassifyRequest,
     ClassifyResponse,
     ErrorBody,
@@ -22,6 +25,8 @@ from app.api.schemas import (
     MeetingList,
     MeetingSummary,
 )
+from app.assistant.agent import DataAssistant, Turn
+from app.assistant.tools import Toolbox
 from app.core.config import Settings
 from app.data.models import DataQualityReport, IssueCode
 from app.data.normalizers import normalize_transcript
@@ -197,6 +202,53 @@ def _classifier(request: Request) -> ClaudeClassifier:
     return state.classifier
 
 
+# Barreras de los endpoints que gastan créditos del LLM. Orden: token, validación de la
+# entrada (un texto inválido no consume cupo) y recién entonces los límites de uso.
+
+
+def _check_token(request: Request, settings: Settings) -> JSONResponse | None:
+    if _authorized(request, settings):
+        return None
+    return error_response(
+        401, "no_autorizado", "Esta función solo se puede usar desde el dashboard."
+    )
+
+
+def _check_limits(request: Request) -> JSONResponse | None:
+    limiter: RateLimiter = request.app.state.rate_limiter
+    if (wait := limiter.check(_client_key(request))) is not None:
+        seconds = max(1, int(wait) + 1)
+        return error_response(
+            429,
+            "demasiadas_solicitudes",
+            f"Alcanzaste el límite de {limiter.max_calls} consultas por minuto. "
+            f"Intenta de nuevo en {seconds} s.",
+            retryable=True,
+            retry_after=seconds,
+        )
+    daily: RateLimiter = request.app.state.daily_limiter
+    if daily.check("global") is not None:
+        return error_response(
+            429,
+            "limite_diario",
+            f"La demo alcanzó su límite de {daily.max_calls} consultas al modelo por día. "
+            "Vuelve a intentarlo mañana; las vistas con el dataset siguen disponibles.",
+            retryable=False,
+        )
+    return None
+
+
+def _llm_error_response(error: LLMError) -> JSONResponse:
+    retryable = error.retryable or error.kind is LLMErrorKind.INVALID_OUTPUT
+    return error_response(
+        _ERROR_STATUS[error.kind],
+        f"llm_{error.kind.value}",
+        error.user_message,
+        retryable=retryable,
+        retry_after=RETRY_AFTER_SECONDS if error.retryable else None,
+    )
+
+
 @router.post(
     "/api/classify",
     response_model=ClassifyResponse,
@@ -213,12 +265,8 @@ def _classifier(request: Request) -> ClaudeClassifier:
 )
 async def classify(request: Request, body: ClassifyRequest) -> ClassifyResponse | JSONResponse:
     settings = _settings(request)
-    if not _authorized(request, settings):
-        return error_response(
-            401,
-            "no_autorizado",
-            "La clasificación en vivo solo se puede usar desde el dashboard.",
-        )
+    if denied := _check_token(request, settings):
+        return denied
     text = body.transcripcion
     if len(text) > settings.classify_max_chars:
         return error_response(
@@ -238,39 +286,13 @@ async def classify(request: Request, body: ClassifyRequest) -> ClassifyResponse 
             "por línea, por ejemplo «Ana (Webdox): …» y «Pedro (Gerente Legal): …».",
         )
 
-    limiter: RateLimiter = request.app.state.rate_limiter
-    if (wait := limiter.check(_client_key(request))) is not None:
-        seconds = max(1, int(wait) + 1)
-        return error_response(
-            429,
-            "demasiadas_solicitudes",
-            f"Alcanzaste el límite de {limiter.max_calls} clasificaciones por minuto. "
-            f"Intenta de nuevo en {seconds} s.",
-            retryable=True,
-            retry_after=seconds,
-        )
-
-    daily: RateLimiter = request.app.state.daily_limiter
-    if daily.check("global") is not None:
-        return error_response(
-            429,
-            "limite_diario",
-            f"La demo alcanzó su límite de {daily.max_calls} clasificaciones por día. "
-            "Vuelve a intentarlo mañana; las vistas con el dataset siguen disponibles.",
-            retryable=False,
-        )
+    if limited := _check_limits(request):
+        return limited
 
     try:
         result = await _classifier(request).classify(normalized.value)
     except LLMError as error:
-        retryable = error.retryable or error.kind is LLMErrorKind.INVALID_OUTPUT
-        return error_response(
-            _ERROR_STATUS[error.kind],
-            f"llm_{error.kind.value}",
-            error.user_message,
-            retryable=retryable,
-            retry_after=RETRY_AFTER_SECONDS if error.retryable else None,
-        )
+        return _llm_error_response(error)
 
     notices = []
     if IssueCode.POSIBLE_PROMPT_INJECTION in codes:
@@ -288,4 +310,62 @@ async def classify(request: Request, body: ClassifyRequest) -> ClassifyResponse 
         latencia_ms=result.latency_ms,
         costo_estimado_usd=estimate_cost_usd(result.model, result.usage),
         avisos=notices,
+    )
+
+
+# ------------------------------------------------------- pregúntale a los datos
+
+
+def _assistant(request: Request) -> DataAssistant:
+    state = request.app.state
+    if state.assistant is None:
+        state.assistant = DataAssistant(state.settings, Toolbox(state.repository))
+    return state.assistant
+
+
+@router.post(
+    "/api/ask",
+    response_model=AskResponse,
+    responses={
+        401: {"model": ErrorBody},
+        413: {"model": ErrorBody},
+        422: {"model": ErrorBody},
+        429: {"model": ErrorBody},
+        502: {"model": ErrorBody},
+        503: {"model": ErrorBody},
+        504: {"model": ErrorBody},
+    },
+    tags=["asistente"],
+)
+async def ask(request: Request, body: AskRequest) -> AskResponse | JSONResponse:
+    """Responde una pregunta sobre los datos con tool calling sobre las métricas."""
+    settings = _settings(request)
+    if denied := _check_token(request, settings):
+        return denied
+    question = body.pregunta.strip()
+    if not question:
+        return error_response(422, "pregunta_vacia", "Escribe una pregunta.")
+    if len(question) > settings.assistant_max_question_chars:
+        return error_response(
+            413,
+            "pregunta_muy_larga",
+            f"La pregunta tiene {len(question)} caracteres; el máximo es "
+            f"{settings.assistant_max_question_chars}.",
+        )
+    if limited := _check_limits(request):
+        return limited
+
+    history = [Turn(t.pregunta, t.respuesta) for t in body.historial]
+    try:
+        answer = await _assistant(request).ask(question, history)
+    except LLMError as error:
+        return _llm_error_response(error)
+
+    return AskResponse(
+        respuesta=answer.respuesta,
+        pasos=[AskStep(**vars(step)) for step in answer.pasos],
+        modelo=answer.modelo,
+        latencia_ms=answer.latencia_ms,
+        llamadas_al_modelo=answer.llamadas_al_modelo,
+        costo_estimado_usd=estimate_cost_usd(answer.modelo, answer.usage),
     )

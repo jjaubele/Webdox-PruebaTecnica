@@ -20,6 +20,7 @@ Toma las 63 reuniones de `clientes.csv`, clasifica cada transcripción con Claud
 | **Agenda del lunes** | Oportunidades sin cerrar, priorizadas, con la razón y una acción concreta para cada una. |
 | **Vendedores** | Conversión y cartera de cada vendedor (objeciones y dolores frecuentes). |
 | **Explorador** | Todas las reuniones con búsqueda y filtros. Al abrir una se ve la transcripción con las citas que respaldan cada categoría. |
+| **Pregúntale a los datos** | Preguntas en lenguaje natural («¿qué objeción se asocia más a perder?»). El modelo responde consultando las métricas con herramientas (*tool calling*) y muestra qué consultó. |
 | **Clasificar reunión** | Pegas una transcripción nueva y la clasifica en vivo con el mismo modelo y prompt. |
 | **Calidad de datos** | Cada problema del CSV, cuántas filas afecta y qué se decidió. |
 | **Validación del LLM** | Exactitud contra un set etiquetado a mano, comparación de modelos, estabilidad y acuerdo con un clasificador por reglas. |
@@ -41,7 +42,7 @@ cp .env.example .env               # completa ANTHROPIC_API_KEY
 uvicorn app.main:app --reload
 ```
 
-La API key solo hace falta para clasificar en vivo o volver a correr el lote. Las clasificaciones de las 60 reuniones ya vienen en `backend/data/classifications.json`, así que el dashboard funciona sin ella.
+La API key solo hace falta para clasificar en vivo, para «Pregúntale a los datos» o para volver a correr el lote. Las clasificaciones de las 60 reuniones ya vienen en `backend/data/classifications.json`, así que el dashboard funciona sin ella.
 
 **Frontend** (http://localhost:3000):
 
@@ -55,7 +56,7 @@ npm run dev
 **Comandos útiles** (desde `backend/`):
 
 ```bash
-pytest                                   # 183 tests
+pytest                                   # 211 tests
 ruff check . && ruff format --check .
 python -m scripts.classify_batch         # clasifica lo que falte o haya cambiado (idempotente)
 python -m scripts.validate --json        # recalcula data/validation_report.json
@@ -115,7 +116,7 @@ Detalle y metodología en [docs/METRICS.md](docs/METRICS.md).
 |---|---|
 | 429 / 529 | El SDK reintenta con backoff exponencial respetando `retry-after`. Si persiste, el usuario ve un mensaje «reintentable». |
 | 5xx, red, timeout | Reintentos y luego 503/504 con un mensaje claro. |
-| 401 / sin saldo | No se reintenta. El dashboard sigue sirviendo las clasificaciones guardadas; solo «Clasificar» muestra el error. |
+| 401 / sin saldo | No se reintenta. El dashboard sigue sirviendo las clasificaciones guardadas; solo «Clasificar» y «Pregúntale a los datos» muestran el error. |
 | Respuesta inválida | Un reintento con feedback, luego 502. |
 | Backend caído | Cada página muestra qué pasó y qué revisar, nunca una pantalla en blanco. |
 
@@ -165,7 +166,7 @@ Detalle por problema en [docs/DATA_QUALITY.md](docs/DATA_QUALITY.md) y en la vis
 ## Extras
 
 - **Costo y escala:** clasificar cada reunión cuesta ~US$ 0,00075 con Haiku y caché del prompt; las 60 costaron unos 4,5 centavos. Con 10.000 reuniones al mes serían ~US$ 7, o la mitad con la Message Batches API. Lo que cambia a esa escala (cola, Postgres, validación continua) está en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#costo-y-escala).
-- **Tool calling:** no se usó. La clasificación extrae un único objeto, y para eso la salida estructurada da el mismo contrato con menos maquinaria (ver [la decisión](docs/ARCHITECTURE.md#llamada-al-llm)).
+- **Tool calling:** «Pregúntale a los datos» le da al modelo seis herramientas de solo lectura sobre las mismas métricas del dashboard (conversión por categoría, agenda, vendedores, buscar y ver reuniones). Toda cifra de la respuesta sale de una herramienta, con n, intervalo y nivel de evidencia, y la vista muestra qué se consultó. Una pregunta cuesta ~US$ 0,002 y tarda ~5 s. La clasificación, en cambio, usa salida estructurada: extrae un único objeto y no hay herramientas entre las que elegir (ver [la decisión](docs/ARCHITECTURE.md#llamada-al-llm) y [el asistente](docs/ARCHITECTURE.md#pregúntale-a-los-datos-tool-calling)).
 
 ## Deploy
 

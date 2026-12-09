@@ -151,6 +151,36 @@ class ClassifyResponse(BaseModel):
     avisos: list[str]
 
 
+class AskTurn(BaseModel):
+    pregunta: str = Field(max_length=2_000)
+    respuesta: str = Field(max_length=8_000)
+
+
+class AskRequest(BaseModel):
+    pregunta: str = Field(description="Pregunta en lenguaje natural sobre las reuniones.")
+    historial: list[AskTurn] = Field(
+        default=[],
+        max_length=6,
+        description="Preguntas y respuestas anteriores, para seguir el hilo.",
+    )
+
+
+class AskStep(BaseModel):
+    herramienta: str
+    entrada: dict
+    error: bool
+    resultado: str
+
+
+class AskResponse(BaseModel):
+    respuesta: str
+    pasos: list[AskStep]
+    modelo: str
+    latencia_ms: int
+    llamadas_al_modelo: int
+    costo_estimado_usd: float | None
+
+
 class ErrorBody(BaseModel):
     error: str
     mensaje: str

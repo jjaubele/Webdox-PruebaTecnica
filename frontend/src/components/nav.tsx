@@ -10,6 +10,7 @@ const ITEMS = [
   { href: "/agenda", label: "Agenda del lunes", hint: "Dónde enfocarse" },
   { href: "/vendedores", label: "Vendedores", hint: "Conversión y mezcla por persona" },
   { href: "/reuniones", label: "Explorador", hint: "Cada reunión y su evidencia" },
+  { href: "/preguntar", label: "Pregúntale a los datos", hint: "Respuestas con fuente", global: true },
   { href: "/clasificar", label: "Clasificar reunión", hint: "Probar el modelo en vivo", global: true },
   { href: "/calidad", label: "Calidad de datos", hint: "Problemas y decisiones", global: true },
   { href: "/validacion", label: "Validación del LLM", hint: "Qué tan bien clasifica", global: true },
