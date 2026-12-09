@@ -1,7 +1,17 @@
 // Cliente de la API de FastAPI. Solo se usa en el servidor (Server Components y
 // Server Actions): el navegador nunca habla directo con el backend.
 
-import type { AgendaItem, Categories, ErrorBody, MeetingList, Metrics } from "./types";
+import type {
+  AgendaItem,
+  Categories,
+  ClassifyResponse,
+  DataQualityReport,
+  ErrorBody,
+  MeetingDetail,
+  MeetingList,
+  Metrics,
+  ValidationReport,
+} from "./types";
 
 const DEFAULT_TIMEOUT_MS = 10_000;
 
@@ -70,7 +80,21 @@ export const api = {
   agenda: (query?: URLSearchParams) => request<AgendaItem[]>(withQuery("/api/agenda", query)),
   meetings: (query?: URLSearchParams) =>
     request<MeetingList>(withQuery("/api/meetings", query)),
+  meeting: (id: string) => request<MeetingDetail>(`/api/meetings/${encodeURIComponent(id)}`),
   categories: () => request<Categories>("/api/categories"),
+  dataQuality: () => request<DataQualityReport>("/api/data-quality"),
+  validation: () => request<ValidationReport>("/api/validation"),
+  classify: (transcripcion: string, clientIp: string | null) =>
+    request<ClassifyResponse>("/api/classify", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        ...(clientIp ? { "X-Forwarded-For": clientIp } : {}),
+      },
+      body: JSON.stringify({ transcripcion }),
+      // El backend reintenta errores transitorios del LLM: se le da margen.
+      timeoutMs: 120_000,
+    }),
 };
 
 export type Loaded<T> = { ok: true; data: T } | { ok: false; error: ApiError };

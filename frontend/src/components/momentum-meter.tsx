@@ -7,10 +7,13 @@ export function MomentumMeter({
   score,
   max = 6,
   level,
+  compact = false,
 }: {
   score: number;
   max?: number;
   level: MomentumLevel;
+  /** Solo el puntaje, para tablas. */
+  compact?: boolean;
 }) {
   return (
     <span
@@ -26,8 +29,8 @@ export function MomentumMeter({
           />
         ))}
       </span>
-      <span className="tabular text-xs text-ink-2">
-        {LEVEL[level]} · {score}/{max}
+      <span className="tabular text-xs whitespace-nowrap text-ink-2">
+        {compact ? `${score}/${max}` : `${LEVEL[level]} · ${score}/${max}`}
       </span>
     </span>
   );

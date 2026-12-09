@@ -6,6 +6,16 @@ export function pct(value: number | null | undefined): string {
   return value === null || value === undefined ? "—" : pct0.format(value);
 }
 
+const pct1f = new Intl.NumberFormat("es-CL", { style: "percent", maximumFractionDigits: 1 });
+
+/** Con un decimal: para exactitudes cercanas a 100 %, donde redondear engaña (99,7 % ≠ 100 %). */
+export function pct1(value: number | null | undefined): string {
+  if (value === null || value === undefined) return "—";
+  // Nunca mostrar 100 % si no es exactamente 100 %.
+  const v = value < 1 && value > 0.9995 ? 0.999 : value;
+  return pct1f.format(v);
+}
+
 /** «39–64 %»: el intervalo de confianza, compacto. */
 export function ci(rate: Rate): string {
   const [lo, hi] = rate.ic95;

@@ -173,3 +173,131 @@ export interface ErrorBody {
   mensaje: string;
   reintentable: boolean;
 }
+
+export interface DataIssue {
+  code: string;
+  field: string;
+  severity: Severity;
+  raw_value: string | null;
+  detail: string;
+}
+
+export interface Evidencias {
+  dolor_principal: string;
+  urgencia: string;
+  acceso_decisor: string;
+  objecion_principal: string;
+  siguiente_paso: string;
+}
+
+export interface Classification extends CategoriesSummary {
+  evidencias: Evidencias;
+  resumen: string;
+}
+
+export interface ClassificationMeta {
+  modelo: string;
+  prompt_version: string;
+  clasificada_en: string;
+  latencia_ms: number | null;
+  intentos: number;
+  fallback_usado: boolean;
+  error: string | null;
+}
+
+export interface MeetingDetail extends MeetingSummary {
+  email: string | null;
+  telefono: string | null;
+  vendedor_original: string;
+  fecha_original: string;
+  cierre_original: string;
+  transcripcion: string;
+  problemas: DataIssue[];
+  clasificacion: Classification | null;
+  clasificacion_meta: ClassificationMeta | null;
+}
+
+export interface IssueSummary {
+  code: string;
+  severity: Severity;
+  title: string;
+  decision: string;
+  count: number;
+  meeting_ids: string[];
+}
+
+export interface DataQualityReport {
+  total_filas: number;
+  reuniones: number;
+  reuniones_analizables: number;
+  reuniones_con_cierre_conocido: number;
+  filas_eliminadas: { fila: number; motivo: string; duplicado_de: string; detail: string }[];
+  issues: IssueSummary[];
+}
+
+export interface FieldAccuracy {
+  aciertos: number;
+  n: number;
+  exactitud: number;
+  ic95: [number, number];
+}
+
+export interface ValidationError {
+  meeting_id: string;
+  field: string;
+  predicted: unknown;
+  expected: unknown[];
+}
+
+export interface SetScore {
+  aciertos: number;
+  n: number;
+  exactitud: number;
+  reuniones_evaluadas: number;
+  reuniones_sin_error: number;
+  faltantes: string[];
+  por_campo: Record<string, FieldAccuracy>;
+  errores: ValidationError[];
+}
+
+export interface SourceScore {
+  meta: {
+    archivo?: string;
+    modelos?: string[];
+    prompts?: string[];
+    reuniones?: number;
+    costo_medio_usd?: number | null;
+    latencia_mediana_ms?: number | null;
+  };
+  ajuste: SetScore;
+  prueba: SetScore;
+}
+
+export interface Disagreement {
+  meeting_id: string;
+  field: string;
+  a: unknown;
+  b: unknown;
+}
+
+export interface ValidationReport {
+  campos: string[];
+  conjuntos: Record<string, string[]>;
+  fuentes: Record<string, SourceScore>;
+  calibracion_confianza: Record<string, { reuniones: number; sin_error: number }>;
+  produccion_vs_reglas: {
+    acuerdo: number;
+    por_campo: Record<string, { iguales: number; n: number }>;
+    desacuerdos: Disagreement[];
+  };
+  pares: Record<string, { acuerdo: number; desacuerdos: Disagreement[] }>;
+}
+
+export interface ClassifyResponse {
+  clasificacion: Classification;
+  momentum: Momentum;
+  modelo: string;
+  latencia_ms: number;
+  costo_estimado_usd: number | null;
+  avisos: string[];
+}

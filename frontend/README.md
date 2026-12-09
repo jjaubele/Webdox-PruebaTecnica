@@ -37,6 +37,17 @@ Abre <http://localhost:3000>.
   - Cada barra trae el intervalo de Wilson, una línea de referencia en la conversión general y una etiqueta de evidencia.
   - Incluye el mapa de calor urgencia × acceso al decisor y el índice de Momentum.
 - **Agenda del lunes** (`/agenda`): las oportunidades abiertas, priorizadas, con las razones y las acciones sugeridas.
+- **Vendedores** (`/vendedores`): la conversión de cada vendedor con su intervalo, y las objeciones y dolores más frecuentes de su cartera.
+- **Explorador** (`/reuniones`): la tabla de reuniones con filtros y orden. Al abrir una (`?id=R027`) aparece un panel lateral con:
+  - las categorías y la cita que respalda cada una;
+  - la transcripción con esas citas resaltadas;
+  - los problemas de datos de la fila.
+- **Clasificar reunión** (`/clasificar`): pegas una transcripción y una server action la envía a `POST /api/classify`. El navegador no conoce la URL del backend, y la acción reenvía la IP del usuario para que el límite por minuto sea por persona.
+- **Calidad de datos** (`/calidad`): el embudo de filas a base del análisis y cada problema detectado con su decisión.
+- **Validación del LLM** (`/validacion`): incluye:
+  - la exactitud contra el set etiquetado a mano (ajuste y prueba);
+  - la comparación de modelos y prompts con su costo y latencia;
+  - la estabilidad entre corridas y el acuerdo con el clasificador por reglas.
 
 ## Decisiones de diseño
 
