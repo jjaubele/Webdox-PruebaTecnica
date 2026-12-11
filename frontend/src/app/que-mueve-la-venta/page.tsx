@@ -3,11 +3,12 @@ import { Suspense } from "react";
 import { ConversionBars, type BarRow } from "@/components/charts/conversion-bars";
 import { Heatmap } from "@/components/charts/heatmap";
 import { StandardFilters } from "@/components/filters-section";
+import { MomentumTable } from "@/components/momentum-explainer";
 import { ApiErrorNotice, Card, EmptyState, PageHeader, Skeleton } from "@/components/ui";
 import { api, load } from "@/lib/api";
 import { toApiQuery, type SearchParams } from "@/lib/filters";
 import { pct } from "@/lib/format";
-import type { Categories, FieldBreakdown } from "@/lib/types";
+import type { FieldBreakdown } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Qué mueve la venta" };
 
@@ -82,8 +83,11 @@ async function Drivers({ searchParams }: { searchParams: Promise<SearchParams> }
       <div className="space-y-6">
         <Card
           title="Momentum de la reunión"
-          subtitle={<MomentumHelp categories={categories.data} />}
+          subtitle="Un índice de 0 a 6 que suma tres señales de avance de la reunión: urgencia, acceso al decisor y siguiente paso."
         >
+          <div className="mb-5">
+            <MomentumTable categories={categories.data} />
+          </div>
           <ConversionBars rows={rowsOf(m.momentum)} reference={overall} caption="Conversión por momentum" />
         </Card>
 
@@ -104,27 +108,6 @@ async function Drivers({ searchParams }: { searchParams: Promise<SearchParams> }
 
         <MethodologyNote methodology={m.metodologia} />
       </div>
-    </>
-  );
-}
-
-function MomentumHelp({ categories }: { categories: Categories }) {
-  const { puntos, maximo } = categories.momentum;
-  const label = (field: string, value: string) =>
-    categories.campos.find((c) => c.field === field)?.values[value]?.label ?? value;
-  return (
-    <>
-      Índice definido antes de mirar los resultados (0 a {maximo} puntos):{" "}
-      {Object.entries(puntos).map(([field, table], i) => (
-        <span key={field}>
-          {i > 0 && "; "}
-          {Object.entries(table)
-            .filter(([, p]) => p > 0)
-            .map(([v, p]) => `${label(field, v)} ${p}`)
-            .join(", ")}
-        </span>
-      ))}
-      .
     </>
   );
 }

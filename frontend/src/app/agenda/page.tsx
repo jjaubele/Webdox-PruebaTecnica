@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense, type ReactNode } from "react";
 import { StandardFilters } from "@/components/filters-section";
 import { MomentumMeter } from "@/components/momentum-meter";
+import { MomentumTable } from "@/components/momentum-explainer";
 import { ApiErrorNotice, EmptyState, PageHeader, Skeleton } from "@/components/ui";
 import { api, load } from "@/lib/api";
 import { toApiQuery, type SearchParams } from "@/lib/filters";
@@ -50,6 +51,12 @@ async function Agenda({ searchParams }: { searchParams: Promise<SearchParams> })
   return (
     <>
       {filters}
+      <details className="mb-6 rounded-lg bg-surface px-4 py-3 text-sm shadow-[0_0_0_1px_var(--color-hairline)]">
+        <summary className="cursor-pointer font-medium select-none">¿Cómo se calcula el momentum?</summary>
+        <div className="mt-3">
+          <MomentumTable categories={categories.data} />
+        </div>
+      </details>
       {items.length === 0 ? (
         <EmptyState title="No hay oportunidades abiertas con estos filtros">
           La agenda solo incluye reuniones clasificadas que no terminaron en venta, de clientes que

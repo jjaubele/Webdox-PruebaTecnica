@@ -1,3 +1,4 @@
+import { MomentumBreakdown } from "@/components/momentum-explainer";
 import { MomentumMeter } from "@/components/momentum-meter";
 import { Notice } from "@/components/ui";
 import type { Categories, Classification, Evidencias, Momentum } from "@/lib/types";
@@ -63,12 +64,7 @@ export function ClassificationView({
           );
         })}
       </dl>
-      {momentum && (
-        <p className="tabular text-xs text-ink-2">
-          Momentum {momentum.puntaje}/{momentum.maximo} = urgencia {momentum.componentes.urgencia ?? 0} + decisor{" "}
-          {momentum.componentes.acceso_decisor ?? 0} + siguiente paso {momentum.componentes.siguiente_paso ?? 0}.
-        </p>
-      )}
+      {momentum && <MomentumBreakdown momentum={momentum} classification={c} categories={categories} />}
     </div>
   );
 }
