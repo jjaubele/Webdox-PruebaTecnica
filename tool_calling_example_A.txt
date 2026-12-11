@@ -1,0 +1,20 @@
+Felipe (Jefe de Administración): …no, si el problema no es firmar, firmar firmamos. Con DocuSign, que lo pagamos aparte.
+Camila (Webdox): Ah, ok, entonces dejemos la firma de lado. ¿Qué es lo que más les duele hoy?
+Felipe (Jefe de Administración): Uf. Mira, somos 14 clínicas dentales y cada una tiene contratos con sus prestadores, los arriendos, los equipos en leasing. Todo en Excel, uno por clínica.
+Rocío (Abogada externa): Y en mi correo. Medio estudio jurídico vive en mi bandeja de entrada, literal.
+Felipe (Jefe de Administración): El año pasado se renovó solo un leasing de un equipo de rayos que ya ni usábamos. Tres años más. Nadie vio la cláusula.
+Camila (Webdox): Eso es justo lo que resuelven las alertas de vencimiento y renovación automática.
+Tomás (Webdox): Perdón que interrumpa, ¿los contratos con prestadores tienen datos de pacientes adentro?
+Rocío (Abogada externa): Algunos anexos sí. Por eso me preocupa dónde quedaría guardado eso. ¿Servidores en Chile?
+Tomás (Webdox): Infraestructura en la nube con cifrado, y te mando el documento de seguridad para que lo revise tu equipo.
+Andrés (Gerente General): Hola, perdón el atraso, venía de otra reunión. ¿En qué van?
+Felipe (Jefe de Administración): Les contaba lo del leasing del rayos.
+Andrés (Gerente General): Ah, eso. No me lo recuerdes. Oye, en marzo nos viene la fiscalización de la Superintendencia y necesito poder mostrar todos los contratos vigentes sin estar tres días buscando.
+Camila (Webdox): Entonces el repositorio con búsqueda y los reportes de vigencia les servirían para la fiscalización.
+Andrés (Gerente General): ¿Y cuánto sale esto por usuario? Seríamos unas veinte personas.
+Camila (Webdox): Depende del plan; lo armamos según el volumen de contratos. Te lo puedo cotizar.
+Andrés (Gerente General): Ya. Anota que ya compramos, jaja. No, en serio, me tengo que ir. Felipe, tú ves esto y me cuentas.
+Felipe (Jefe de Administración): Dale.
+Rocío (Abogada externa): Yo igual necesito ver lo de seguridad antes de dar el visto bueno.
+Camila (Webdox): Perfecto. ¿Les parece si agendamos algo para la próxima semana?
+Felipe (Jefe de Administración): Mándanos la info por correo y lo vemos internamente, cualquier cosa te escribo.
