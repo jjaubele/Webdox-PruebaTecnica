@@ -134,6 +134,8 @@ def test_reference_endpoints(client):
     categories = client.get("/api/categories").json()
     assert {c["field"] for c in categories["campos"]} >= {"urgencia", "objecion_principal"}
     assert "Ana Gómez" in categories["vendedores"]
+    assert set(categories["confianza"]) == {"alta", "media", "baja"}
+    assert categories["confianza"]["media"]["description"] == "Alguna categoría requirió inferir."
 
 
 def test_cors_allows_the_configured_frontend(client):

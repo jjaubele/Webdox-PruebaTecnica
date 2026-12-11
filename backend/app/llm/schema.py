@@ -109,6 +109,20 @@ class Confianza(StrEnum):
     BAJA = "baja"
 
 
+# Autoevaluación del modelo. Una sola fuente: arma la instrucción del schema y lo que
+# muestran la API y el dashboard. Cambiar este texto cambia el schema y, con él, la
+# caché de clasificaciones (el lote reclasificaría todo).
+CONFIDENCE_GUIDE: dict[Confianza, tuple[str, str]] = {
+    Confianza.ALTA: ("Alta", "todas las categorías tienen una cita explícita que las respalda."),
+    Confianza.MEDIA: ("Media", "alguna categoría requirió inferir."),
+    Confianza.BAJA: (
+        "Baja",
+        "varias categorías sin evidencia, o la reunión no es una conversación comercial "
+        "completa (seguimiento sin contexto, cortada).",
+    ),
+}
+
+
 class CategoryValue(BaseModel):
     label: str
     description: str
@@ -401,9 +415,9 @@ class Classification(BaseModel):
     evidencias: Evidencias
     resumen: str = Field(description="Una frase, en español, con lo esencial de la reunión.")
     confianza: Confianza = Field(
-        description="alta: todas las categorías tienen una cita explícita que las respalda. "
-        "media: alguna categoría requirió inferir. baja: varias categorías sin evidencia, o la "
-        "reunión no es una conversación comercial completa (seguimiento sin contexto, cortada)."
+        description=" ".join(
+            f"{level.value}: {text}" for level, (_, text) in CONFIDENCE_GUIDE.items()
+        )
     )
 
 

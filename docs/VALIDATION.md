@@ -124,6 +124,16 @@ La revisión humana de R051 también resolvió R046, que usa la misma frase: «�
 
 ## 6. ¿Sirve la confianza que reporta el modelo?
 
+La confianza no se calcula en el código: es una **autoevaluación del modelo**, un campo más del JSON que devuelve. Para que no sea arbitraria, el schema le da un criterio para cada nivel ([`CONFIDENCE_GUIDE`](../backend/app/llm/schema.py)), basado en cuánta evidencia explícita encontró:
+
+| Confianza | Criterio |
+|---|---|
+| Alta | Todas las categorías tienen una cita explícita que las respalda. |
+| Media | Alguna categoría requirió inferir. |
+| Baja | Varias categorías sin evidencia, o la reunión no es una conversación comercial completa (seguimiento sin contexto, cortada). |
+
+Además, el prompt pide que, si la evidencia es ambigua, el modelo elija la categoría más cercana y baje la confianza. No es una probabilidad: «alta» no significa «95 % de acierto». Tampoco entra en ninguna métrica (ni en el momentum, ni en las tasas, ni en la agenda); el dashboard la muestra con su criterio en el detalle de cada reunión.
+
 Resultado de Haiku v3 sobre el set etiquetado:
 
 | Confianza | Reuniones | Sin ningún error |

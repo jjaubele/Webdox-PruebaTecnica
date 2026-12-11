@@ -224,13 +224,19 @@ async function Validation() {
 
       <Card
         title="¿La confianza que declara el modelo sirve?"
-        subtitle="Reuniones del set etiquetado sin ningún error, según la confianza que el modelo se asignó."
+        subtitle="La confianza es una autoevaluación del modelo: la elige él mismo con los criterios de la tabla. Aquí se compara con sus errores reales en el set etiquetado."
       >
         <DataTable
           caption="Calibración de la confianza"
-          columns={[{ label: "Confianza" }, { label: "Reuniones", align: "right" }, { label: "Sin error", align: "right" }]}
+          columns={[
+            { label: "Confianza" },
+            { label: "Criterio que recibe el modelo" },
+            { label: "Reuniones", align: "right" },
+            { label: "Sin error", align: "right" },
+          ]}
           rows={Object.entries(r.calibracion_confianza).map(([level, v]) => [
-            level,
+            categories.ok ? (categories.data.confianza[level]?.label ?? level) : level,
+            categories.ok ? (categories.data.confianza[level]?.description ?? "") : "",
             v.reuniones,
             `${v.sin_error}/${v.reuniones} (${pct(v.reuniones ? v.sin_error / v.reuniones : null)})`,
           ])}

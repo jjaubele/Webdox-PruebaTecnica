@@ -126,6 +126,8 @@ export interface Categories {
     puntos: Record<string, Record<string, number>>;
   };
   evidencia: Record<Evidence, string>;
+  /** Autoevaluación del modelo: qué significa cada nivel de confianza. */
+  confianza: Record<string, CategoryValue>;
   metodologia: Record<string, string>;
   vendedores: string[];
 }

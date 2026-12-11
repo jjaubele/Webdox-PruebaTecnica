@@ -34,7 +34,7 @@ from app.llm.client import ClaudeClassifier
 from app.llm.errors import LLMError, LLMErrorKind
 from app.llm.pricing import estimate_cost_usd
 from app.llm.prompt import PROMPT_VERSION
-from app.llm.schema import CATEGORY_GUIDE
+from app.llm.schema import CATEGORY_GUIDE, CONFIDENCE_GUIDE
 from app.services.repository import Repository
 
 router = APIRouter()
@@ -154,6 +154,10 @@ def categories(request: Request) -> dict[str, Any]:
             "puntos": {f: {str(k): v for k, v in t.items()} for f, t in POINTS.items()},
         },
         "evidencia": {e.value: lbl for e, lbl in EVIDENCE_LABELS.items()},
+        "confianza": {
+            level.value: {"label": label, "description": text[0].upper() + text[1:]}
+            for level, (label, text) in CONFIDENCE_GUIDE.items()
+        },
         "metodologia": METHODOLOGY,
         "vendedores": sorted({v.meeting.vendedor for v in snapshot.views if v.meeting.vendedor}),
     }

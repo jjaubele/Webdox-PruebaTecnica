@@ -4,11 +4,6 @@ import { Notice } from "@/components/ui";
 import type { Categories, Classification, Evidencias, Momentum } from "@/lib/types";
 
 const LANGUAGES: Record<string, string> = { es: "español", en: "inglés", pt: "portugués", otro: "otro idioma" };
-const CONFIDENCE: Record<string, string> = {
-  alta: "Alta: cada categoría tiene una cita que la respalda.",
-  media: "Media: alguna categoría requirió inferir.",
-  baja: "Baja: varias categorías sin evidencia o reunión incompleta.",
-};
 
 /** Categorías del LLM con la cita que justifica cada una. Sirve para el detalle y para «Clasificar». */
 export function ClassificationView({
@@ -37,11 +32,15 @@ export function ClassificationView({
         <span className={c.senal_de_compra ? "font-medium" : "text-ink-2"}>
           {c.senal_de_compra ? "✓ Con señal de compra" : "Sin señal de compra"}
         </span>
-        <span className="text-ink-2" title={CONFIDENCE[c.confianza]}>
-          Confianza {c.confianza}
-        </span>
+        <span className="text-ink-2">Confianza {categories.confianza[c.confianza]?.label.toLowerCase() ?? c.confianza}</span>
         {c.idioma !== "es" && <span className="text-ink-2">Reunión en {LANGUAGES[c.idioma] ?? c.idioma}</span>}
       </div>
+
+      {categories.confianza[c.confianza] && (
+        <p className="-mt-2 text-xs text-ink-2">
+          Confianza que se asignó el modelo: {categories.confianza[c.confianza].description}
+        </p>
+      )}
 
       <dl className="divide-y divide-grid rounded-lg bg-surface shadow-[0_0_0_1px_var(--color-hairline)]">
         {categories.campos.map((field) => {
